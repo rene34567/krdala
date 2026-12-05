@@ -1,0 +1,36 @@
+{
+  "schema_version": 2,
+  "snapshot_id": "20261205T224129Z",
+  "status": "ok",
+  "source_generated_at": "2026-12-05T22:41:29.724435+00:00",
+  "reference": {
+    "schema_version": 1,
+    "model_version": "1.0.0-c2-consumer",
+    "snapshot_id": "20261205T224129Z",
+    "source_generated_at": "2026-12-05T22:41:29.724435+00:00",
+    "evaluated_at": "2026-12-05T22:45:00.051189+00:00",
+    "review_sha256": "f9099d30a6af514dbcd49df14b1924af0dcba0412f2aad365f3099b70fe974b8",
+    "actual_trade_amounts": null,
+    "trade_proposals": [],
+    "orders_enabled": false,
+    "executable": false,
+    "recommendation_eligible": false,
+    "trade_proposal_available": false,
+    "actual_stress_loss_verified": false,
+    "forecast_calibrated": false,
+    "actual_portfolio_risk_recomputed": false,
+    "status": "INPUTS_REQUIRED",
+    "blocking_reasons": [
+      "C2_DEPENDENCY_FAILED"
+    ],
+    "signals": [],
+    "reference_allocation": null,
+    "history": {},
+    "funding": null,
+    "valid_until": "2026-12-05T22:45:00.051189+00:00",
+    "execution_blockers": [
+      "C2_DEPENDENCY_FAILED"
+    ],
+    "projection_sha256": "e1ac2b774d1e2759ef133b2dd2f7e9b3d573273b751054edc96804be79141068"
+  }
+}
