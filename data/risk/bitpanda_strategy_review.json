@@ -1,0 +1,542 @@
+{
+  "schema_version": 2,
+  "snapshot_id": "20261212T132609Z",
+  "status": "ok",
+  "source_generated_at": "2026-12-12T13:26:09.886747+00:00",
+  "review": {
+    "schema_version": 1,
+    "model_version": "1.0.0-b3-consumer",
+    "wallet": "bitpanda",
+    "snapshot_id": "20261212T132609Z",
+    "source_generated_at": "2026-12-12T13:26:09.886747+00:00",
+    "accounting_at": "2026-12-12T13:25:21.166527+00:00",
+    "evaluated_at": "2026-12-12T13:26:10.397954+00:00",
+    "report_status": "REVIEW_REQUIRED",
+    "source_report_sha256": "26751df4ddf55ac4f509bbc328e275abf6b773cec122a85602c09f9e3a30386e",
+    "status": "REFERENCE_ANALYSIS",
+    "positions": [
+      {
+        "wallet": "bitpanda",
+        "network": "bitpanda",
+        "access_channel": "bitpanda_native",
+        "symbol": "BTC2L",
+        "asset_id": "1ed5e973-6cac-646e-b114-3a29a52737c3",
+        "underlying_symbol": "BTC",
+        "product_type": "cfd_long_2x",
+        "amount": null,
+        "current_value_eur": null,
+        "evidence_status": "MISSING_OR_AMBIGUOUS",
+        "valuation_at": null,
+        "quantity_status": "UNKNOWN",
+        "open_cost_basis_eur": "0",
+        "realized_pnl_eur": "-18.319999999999986287",
+        "unrealized_pnl_eur": null,
+        "unrealized_pnl_pct": null,
+        "accounting_validated": false,
+        "costs_status": "UNVERIFIED_NO_ADDITIONAL_DEDUCTION",
+        "source": "long_accounting_report",
+        "trade_fee_breakdown": {
+          "schema_version": 1,
+          "scope": "RECORDED_PRODUCT_TRADES",
+          "separate_financing_costs_eur": null,
+          "all_costs_net_eur": null,
+          "recorded_buy_outlay_eur": null,
+          "status": "RECONCILIATION_REQUIRED",
+          "realized": null,
+          "unrealized": null
+        }
+      },
+      {
+        "wallet": "bitpanda",
+        "network": "bitpanda",
+        "access_channel": "bitpanda_native",
+        "symbol": "BTC1S",
+        "asset_id": "1ed5e973-70ff-6156-8348-3a29a52737c3",
+        "underlying_symbol": "BTC",
+        "product_type": "cfd_short",
+        "amount": "0.00698508",
+        "current_value_eur": "0.24",
+        "evidence_status": "OBSERVED",
+        "valuation_at": "2026-12-12T13:25:21.166527+00:00",
+        "quantity_status": "MATCH",
+        "open_cost_basis_eur": "0.24924825304129783",
+        "realized_pnl_eur": "13.0392482530412910579",
+        "unrealized_pnl_eur": "-0.00924825304129783",
+        "unrealized_pnl_pct": "-3.710458520150787635862632096",
+        "accounting_validated": false,
+        "costs_status": "UNVERIFIED_NO_ADDITIONAL_DEDUCTION",
+        "source": "native_short_fifo",
+        "trade_fee_breakdown": {
+          "schema_version": 1,
+          "scope": "RECORDED_PRODUCT_TRADES",
+          "separate_financing_costs_eur": null,
+          "all_costs_net_eur": null,
+          "recorded_buy_outlay_eur": "580.0",
+          "status": "PARTIAL_TRADE_FEES",
+          "evidence_counts": {
+            "included_native": 34,
+            "unresolved": 3
+          },
+          "realized": {
+            "status": "INCOMPLETE",
+            "product_price_pnl_eur": null,
+            "trade_fees_eur": null,
+            "evidenced_trade_fees_eur": "5.17000000",
+            "after_trade_fees_eur": null,
+            "unknown_trade_count": 3
+          },
+          "unrealized": {
+            "status": "RECONCILED_TRADE_FEES",
+            "product_price_pnl_eur": "-0.00924825304129783",
+            "trade_fees_eur": "0E-8",
+            "evidenced_trade_fees_eur": "0E-8",
+            "after_trade_fees_eur": "-0.00924825304129783",
+            "unknown_trade_count": 0
+          }
+        }
+      },
+      {
+        "wallet": "bitpanda",
+        "network": "bitpanda",
+        "access_channel": "bitpanda_native",
+        "symbol": "ETH2L",
+        "asset_id": "1ed5e973-73cc-6578-847f-3a29a52737c3",
+        "underlying_symbol": "ETH",
+        "product_type": "cfd_long_2x",
+        "amount": "0.00051934",
+        "current_value_eur": "0.01",
+        "evidence_status": "OBSERVED",
+        "valuation_at": "2026-12-12T13:25:21.166527+00:00",
+        "quantity_status": "MATCH",
+        "open_cost_basis_eur": "0.014921039361738053",
+        "realized_pnl_eur": "-9.23507896063826129",
+        "unrealized_pnl_eur": "-0.004921039361738053",
+        "unrealized_pnl_pct": "-32.98054004439563206367803848",
+        "accounting_validated": false,
+        "costs_status": "UNVERIFIED_NO_ADDITIONAL_DEDUCTION",
+        "source": "long_accounting_report",
+        "trade_fee_breakdown": {
+          "schema_version": 1,
+          "scope": "RECORDED_PRODUCT_TRADES",
+          "separate_financing_costs_eur": null,
+          "all_costs_net_eur": null,
+          "recorded_buy_outlay_eur": "90.0",
+          "status": "RECONCILED_TRADE_FEES",
+          "evidence_counts": {
+            "included_native": 9
+          },
+          "realized": {
+            "status": "RECONCILED_TRADE_FEES",
+            "product_price_pnl_eur": "-8.42507896063826129",
+            "trade_fees_eur": "0.81",
+            "evidenced_trade_fees_eur": "0.81",
+            "after_trade_fees_eur": "-9.23507896063826129",
+            "unknown_trade_count": 0
+          },
+          "unrealized": {
+            "status": "RECONCILED_TRADE_FEES",
+            "product_price_pnl_eur": "-0.004921039361738053",
+            "trade_fees_eur": "0",
+            "evidenced_trade_fees_eur": "0",
+            "after_trade_fees_eur": "-0.004921039361738053",
+            "unknown_trade_count": 0
+          }
+        }
+      },
+      {
+        "wallet": "bitpanda",
+        "network": "bitpanda",
+        "access_channel": "bitpanda_native",
+        "symbol": "ETH1S",
+        "asset_id": "1ed5e973-76ac-6180-b638-3a29a52737c3",
+        "underlying_symbol": "ETH",
+        "product_type": "cfd_short",
+        "amount": "0.00580504",
+        "current_value_eur": "0.24",
+        "evidence_status": "OBSERVED",
+        "valuation_at": "2026-12-12T13:25:21.166527+00:00",
+        "quantity_status": "MATCH",
+        "open_cost_basis_eur": "0.27376387912584477",
+        "realized_pnl_eur": "4.103763879125841259",
+        "unrealized_pnl_eur": "-0.03376387912584477",
+        "unrealized_pnl_pct": "-12.33321182971843701092430872",
+        "accounting_validated": false,
+        "costs_status": "UNVERIFIED_NO_ADDITIONAL_DEDUCTION",
+        "source": "native_short_fifo",
+        "trade_fee_breakdown": {
+          "schema_version": 1,
+          "scope": "RECORDED_PRODUCT_TRADES",
+          "separate_financing_costs_eur": null,
+          "all_costs_net_eur": null,
+          "recorded_buy_outlay_eur": "280.0",
+          "status": "PARTIAL_TRADE_FEES",
+          "evidence_counts": {
+            "included_native": 20,
+            "unresolved": 1
+          },
+          "realized": {
+            "status": "INCOMPLETE",
+            "product_price_pnl_eur": null,
+            "trade_fees_eur": null,
+            "evidenced_trade_fees_eur": "2.45000000",
+            "after_trade_fees_eur": null,
+            "unknown_trade_count": 1
+          },
+          "unrealized": {
+            "status": "RECONCILED_TRADE_FEES",
+            "product_price_pnl_eur": "-0.03376387912584477",
+            "trade_fees_eur": "0E-8",
+            "evidenced_trade_fees_eur": "0E-8",
+            "after_trade_fees_eur": "-0.03376387912584477",
+            "unknown_trade_count": 0
+          }
+        }
+      },
+      {
+        "wallet": "bitpanda",
+        "network": "bitpanda",
+        "access_channel": "bitpanda_native",
+        "symbol": "SOL2L",
+        "asset_id": "1edaeaf7-6e9b-6c5e-bb27-4a8b18153f58",
+        "underlying_symbol": "SOL",
+        "product_type": "cfd_long_2x",
+        "amount": "0.00590228",
+        "current_value_eur": "0.20",
+        "evidence_status": "OBSERVED",
+        "valuation_at": "2026-12-12T13:25:21.166527+00:00",
+        "quantity_status": "MATCH",
+        "open_cost_basis_eur": "0.19800551504073383",
+        "realized_pnl_eur": "-17.151994484959272298",
+        "unrealized_pnl_eur": "0.00199448495926617",
+        "unrealized_pnl_pct": "1.007287579265589238689053500",
+        "accounting_validated": false,
+        "costs_status": "UNVERIFIED_NO_ADDITIONAL_DEDUCTION",
+        "source": "long_accounting_report",
+        "trade_fee_breakdown": {
+          "schema_version": 1,
+          "scope": "RECORDED_PRODUCT_TRADES",
+          "separate_financing_costs_eur": null,
+          "all_costs_net_eur": null,
+          "recorded_buy_outlay_eur": "205.0",
+          "status": "RECONCILED_TRADE_FEES",
+          "evidence_counts": {
+            "included_native": 19
+          },
+          "realized": {
+            "status": "RECONCILED_TRADE_FEES",
+            "product_price_pnl_eur": "-15.271994484959272298",
+            "trade_fees_eur": "1.88000000",
+            "evidenced_trade_fees_eur": "1.88000000",
+            "after_trade_fees_eur": "-17.151994484959272298",
+            "unknown_trade_count": 0
+          },
+          "unrealized": {
+            "status": "RECONCILED_TRADE_FEES",
+            "product_price_pnl_eur": "0.00199448495926617",
+            "trade_fees_eur": "0E-8",
+            "evidenced_trade_fees_eur": "0E-8",
+            "after_trade_fees_eur": "0.00199448495926617",
+            "unknown_trade_count": 0
+          }
+        }
+      },
+      {
+        "wallet": "bitpanda",
+        "network": "bitpanda",
+        "access_channel": "bitpanda_native",
+        "symbol": "SOL1S",
+        "asset_id": "1edaeaf7-6d01-6394-ac01-4a8b18153f58",
+        "underlying_symbol": "SOL",
+        "product_type": "cfd_short",
+        "amount": "0.00082303",
+        "current_value_eur": "0.11",
+        "evidence_status": "OBSERVED",
+        "valuation_at": "2026-12-12T13:25:21.166527+00:00",
+        "quantity_status": "MATCH",
+        "open_cost_basis_eur": "0.09833124459735387",
+        "realized_pnl_eur": "0.50833124459735049",
+        "unrealized_pnl_eur": "0.01166875540264613",
+        "unrealized_pnl_pct": "11.86678298482570056333484902",
+        "accounting_validated": false,
+        "costs_status": "UNVERIFIED_NO_ADDITIONAL_DEDUCTION",
+        "source": "native_short_fifo",
+        "trade_fee_breakdown": {
+          "schema_version": 1,
+          "scope": "RECORDED_PRODUCT_TRADES",
+          "separate_financing_costs_eur": null,
+          "all_costs_net_eur": null,
+          "recorded_buy_outlay_eur": "130.0",
+          "status": "RECONCILED_TRADE_FEES",
+          "evidence_counts": {
+            "included_native": 12
+          },
+          "realized": {
+            "status": "RECONCILED_TRADE_FEES",
+            "product_price_pnl_eur": "1.82833124459735049",
+            "trade_fees_eur": "1.32",
+            "evidenced_trade_fees_eur": "1.32",
+            "after_trade_fees_eur": "0.50833124459735049",
+            "unknown_trade_count": 0
+          },
+          "unrealized": {
+            "status": "RECONCILED_TRADE_FEES",
+            "product_price_pnl_eur": "0.01166875540264613",
+            "trade_fees_eur": "0",
+            "evidenced_trade_fees_eur": "0",
+            "after_trade_fees_eur": "0.01166875540264613",
+            "unknown_trade_count": 0
+          }
+        }
+      }
+    ],
+    "strategies": [
+      {
+        "underlying_symbol": "BTC",
+        "long_symbol": "BTC2L",
+        "short_symbol": "BTC1S",
+        "long_asset_id": "1ed5e973-6cac-646e-b114-3a29a52737c3",
+        "short_asset_id": "1ed5e973-70ff-6156-8348-3a29a52737c3",
+        "status": "DATA_REQUIRED",
+        "trends": {
+          "1": {
+            "confirmed": true,
+            "direction": "up",
+            "history_ready": true,
+            "daily_return_fraction": 0.045497253201016274,
+            "daily_return_pct": 4.5497253201016274,
+            "r2": 0.39880595893713155,
+            "expected_return_pct": null
+          },
+          "18": {
+            "confirmed": true,
+            "direction": "up",
+            "history_ready": true,
+            "daily_return_fraction": 0.03680868186410802,
+            "daily_return_pct": 3.6808681864108017,
+            "r2": 0.8353804541842443,
+            "expected_return_pct": null
+          },
+          "72": {
+            "confirmed": true,
+            "direction": "down",
+            "history_ready": true,
+            "daily_return_fraction": -0.018652845232409176,
+            "daily_return_pct": -1.8652845232409176,
+            "r2": 0.5107556687500694,
+            "expected_return_pct": null
+          }
+        },
+        "confirmation_stage": 2,
+        "correlation_scale": 0.6005547703509136,
+        "reference_target_weights": null,
+        "reference_capital_eur": 100.0,
+        "reference_basis": "equal_hypothetical_sleeves_not_actual_portfolio",
+        "comparisons": [],
+        "scenario_review_candidate": false,
+        "blocking_reasons": [
+          "FEE_MODEL_REVIEW_EXPIRED",
+          "RECONCILED_LONG_REFERENCE_REQUIRED",
+          "BTC2L_OBSERVED_PRICE_REQUIRED"
+        ],
+        "valid_until": null,
+        "btc_lead_applied": false
+      },
+      {
+        "underlying_symbol": "ETH",
+        "long_symbol": "ETH2L",
+        "short_symbol": "ETH1S",
+        "long_asset_id": "1ed5e973-73cc-6578-847f-3a29a52737c3",
+        "short_asset_id": "1ed5e973-76ac-6180-b638-3a29a52737c3",
+        "status": "DATA_REQUIRED",
+        "trends": {
+          "1": {
+            "confirmed": true,
+            "direction": "up",
+            "history_ready": true,
+            "daily_return_fraction": 0.04560369745335069,
+            "daily_return_pct": 4.560369745335069,
+            "r2": 0.4442350810782094,
+            "expected_return_pct": null
+          },
+          "18": {
+            "confirmed": true,
+            "direction": "up",
+            "history_ready": true,
+            "daily_return_fraction": 0.02658118995297154,
+            "daily_return_pct": 2.658118995297154,
+            "r2": 0.8849661020727733,
+            "expected_return_pct": null
+          },
+          "72": {
+            "confirmed": false,
+            "direction": "unconfirmed",
+            "history_ready": true,
+            "daily_return_fraction": -0.007938566360577104,
+            "daily_return_pct": -0.7938566360577104,
+            "r2": 0.36817198471527,
+            "expected_return_pct": null
+          }
+        },
+        "confirmation_stage": 2,
+        "correlation_scale": 0.6005547703509136,
+        "reference_target_weights": null,
+        "reference_capital_eur": 100.0,
+        "reference_basis": "equal_hypothetical_sleeves_not_actual_portfolio",
+        "comparisons": [],
+        "scenario_review_candidate": false,
+        "blocking_reasons": [
+          "FEE_MODEL_REVIEW_EXPIRED"
+        ],
+        "valid_until": null,
+        "btc_lead_applied": false
+      },
+      {
+        "underlying_symbol": "SOL",
+        "long_symbol": "SOL2L",
+        "short_symbol": "SOL1S",
+        "long_asset_id": "1edaeaf7-6e9b-6c5e-bb27-4a8b18153f58",
+        "short_asset_id": "1edaeaf7-6d01-6394-ac01-4a8b18153f58",
+        "status": "DATA_REQUIRED",
+        "trends": {
+          "1": {
+            "confirmed": true,
+            "direction": "down",
+            "history_ready": true,
+            "daily_return_fraction": -0.06383237550069454,
+            "daily_return_pct": -6.383237550069454,
+            "r2": 0.2880442197817883,
+            "expected_return_pct": null
+          },
+          "18": {
+            "confirmed": true,
+            "direction": "up",
+            "history_ready": true,
+            "daily_return_fraction": 0.03839467730212087,
+            "daily_return_pct": 3.839467730212087,
+            "r2": 0.7198264346481658,
+            "expected_return_pct": null
+          },
+          "72": {
+            "confirmed": true,
+            "direction": "down",
+            "history_ready": true,
+            "daily_return_fraction": -0.028135853217654994,
+            "daily_return_pct": -2.8135853217654994,
+            "r2": 0.7559763294367468,
+            "expected_return_pct": null
+          }
+        },
+        "confirmation_stage": 1,
+        "correlation_scale": 0.6005547703509136,
+        "reference_target_weights": null,
+        "reference_capital_eur": 100.0,
+        "reference_basis": "equal_hypothetical_sleeves_not_actual_portfolio",
+        "comparisons": [],
+        "scenario_review_candidate": false,
+        "blocking_reasons": [
+          "FEE_MODEL_REVIEW_EXPIRED"
+        ],
+        "valid_until": null,
+        "btc_lead_applied": false
+      }
+    ],
+    "correlations": {
+      "BTC/ETH": {
+        "18": {
+          "status": "AVAILABLE",
+          "samples": 72,
+          "correlation": 0.878300686135313,
+          "descriptive_only": true,
+          "statistical_significance_claimed": false,
+          "expected_returns": 72,
+          "observed_fraction": 1.0
+        },
+        "72": {
+          "status": "AVAILABLE",
+          "samples": 288,
+          "correlation": 0.8863240654026474,
+          "descriptive_only": true,
+          "statistical_significance_claimed": false,
+          "expected_returns": 288,
+          "observed_fraction": 1.0
+        }
+      },
+      "BTC/SOL": {
+        "18": {
+          "status": "AVAILABLE",
+          "samples": 72,
+          "correlation": 0.6124710963819883,
+          "descriptive_only": true,
+          "statistical_significance_claimed": false,
+          "expected_returns": 72,
+          "observed_fraction": 1.0
+        },
+        "72": {
+          "status": "AVAILABLE",
+          "samples": 288,
+          "correlation": 0.7563062379514883,
+          "descriptive_only": true,
+          "statistical_significance_claimed": false,
+          "expected_returns": 288,
+          "observed_fraction": 1.0
+        }
+      },
+      "ETH/SOL": {
+        "18": {
+          "status": "AVAILABLE",
+          "samples": 72,
+          "correlation": 0.7039471476402799,
+          "descriptive_only": true,
+          "statistical_significance_claimed": false,
+          "expected_returns": 72,
+          "observed_fraction": 1.0
+        },
+        "72": {
+          "status": "AVAILABLE",
+          "samples": 288,
+          "correlation": 0.8095706573375037,
+          "descriptive_only": true,
+          "statistical_significance_claimed": false,
+          "expected_returns": 288,
+          "observed_fraction": 1.0
+        }
+      }
+    },
+    "primary_strategy_source": "bitpanda_long_positions.report.rotation_reference",
+    "alternative_strategy_files": [
+      "bitpanda_leverage_rotation.json",
+      "bitpanda_short_strategies.json"
+    ],
+    "alternative_strategy_policy": "LEGACY_REFERENCE_ONLY_NOT_ADDITIVE_PROPOSALS",
+    "actual_trade_amounts": null,
+    "trade_proposal_available": false,
+    "orders_enabled": false,
+    "automatic_reallocation_enabled": false,
+    "recommendation_eligible": false,
+    "forecast_calibrated": false,
+    "expected_return_pct": null,
+    "sizing_status": "FUNDED_BUDGET_AND_EXECUTION_EVIDENCE_REQUIRED",
+    "portfolio_totals_recomputed": false,
+    "valid_until": "2026-12-12T13:40:21.166527+00:00",
+    "accounting_validated": false,
+    "warnings": [
+      "SOME_PRODUCT_BALANCES_UNAVAILABLE",
+      "ACCOUNTING_NOT_FULLY_VALIDATED"
+    ],
+    "settings": {
+      "stage_risk_fractions": [
+        0.2,
+        0.5,
+        1.0
+      ],
+      "horizon_hours": 24.0,
+      "min_switch_advantage_pct": 1.0,
+      "min_switch_net_return_pct": 1.0,
+      "min_target_change_pct": 10.0,
+      "extra_cost_allowance_pct": 0.25
+    },
+    "btc_lead_policy": "DISABLED_NO_REPEATABLE_EVIDENCE",
+    "fee_model_reviewed_at": "2026-11-23",
+    "short_model_reviewed_at": "2026-11-10"
+  }
+}

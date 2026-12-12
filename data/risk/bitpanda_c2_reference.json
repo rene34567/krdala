@@ -1,0 +1,237 @@
+{
+  "schema_version": 2,
+  "snapshot_id": "20261212T132609Z",
+  "status": "ok",
+  "source_generated_at": "2026-12-12T13:26:09.886747+00:00",
+  "reference": {
+    "schema_version": 1,
+    "model_version": "1.0.0-c2-consumer",
+    "snapshot_id": "20261212T132609Z",
+    "source_generated_at": "2026-12-12T13:26:09.886747+00:00",
+    "evaluated_at": "2026-12-12T13:31:01.789777+00:00",
+    "review_sha256": "a56655b5f5138be05b3a937fa56ff04d4c28594091aa0088ef789782dc2b9441",
+    "actual_trade_amounts": null,
+    "trade_proposals": [],
+    "orders_enabled": false,
+    "executable": false,
+    "recommendation_eligible": false,
+    "trade_proposal_available": false,
+    "actual_stress_loss_verified": false,
+    "forecast_calibrated": false,
+    "actual_portfolio_risk_recomputed": false,
+    "status": "INPUTS_REQUIRED",
+    "signals": [
+      {
+        "underlying_symbol": "BTC",
+        "direction": "up",
+        "confirmation_stage": 2,
+        "meanreturn": {
+          "pair": "BTC/EUR",
+          "status": "UNAVAILABLE",
+          "direction": null,
+          "z_score": null,
+          "observed_at": null,
+          "lookback": "7D",
+          "strong_zone": 2.0,
+          "basis": "existing_EUR_pair_dashboard_zscore",
+          "formula_verified": false,
+          "resolution": "5m",
+          "interpolated": false,
+          "observed_fraction": 0.22756569162121965,
+          "observed_points": 459,
+          "expected_points": 2017,
+          "max_gap_minutes": 5.0,
+          "last_label_at": "2026-12-12T13:25:00+00:00",
+          "reason": "FRESH_COMPLETE_MEANRETURN_HISTORY_REQUIRED",
+          "fallback_used": false,
+          "attempts": {
+            "5m": {
+              "status": "UNAVAILABLE",
+              "reason": "FRESH_COMPLETE_MEANRETURN_HISTORY_REQUIRED",
+              "observed_fraction": 0.22756569162121965,
+              "max_gap_minutes": 5.0
+            },
+            "15m": {
+              "status": "UNAVAILABLE",
+              "reason": "FRESH_COMPLETE_MEANRETURN_HISTORY_REQUIRED",
+              "observed_fraction": 0.22734026745913818,
+              "max_gap_minutes": 15.0
+            }
+          }
+        },
+        "b3_cost_review_candidate": false,
+        "b3_cost_status": "DATA_REQUIRED",
+        "meanreturn_required": false,
+        "meanreturn_confirmed": false,
+        "stage_use_pct": "50",
+        "blocking_reasons": [
+          "BTC2L_OBSERVED_PRICE_REQUIRED",
+          "FEE_MODEL_REVIEW_EXPIRED",
+          "FRESH_B3_EVIDENCE_REQUIRED",
+          "RECONCILED_LONG_REFERENCE_REQUIRED"
+        ],
+        "alignment_bonus_pp": "0",
+        "effective_use_pct": "50",
+        "target_symbol": null
+      },
+      {
+        "underlying_symbol": "ETH",
+        "direction": "up",
+        "confirmation_stage": 2,
+        "meanreturn": {
+          "pair": "ETH/EUR",
+          "status": "UNAVAILABLE",
+          "direction": null,
+          "z_score": null,
+          "observed_at": null,
+          "lookback": "7D",
+          "strong_zone": 2.0,
+          "basis": "existing_EUR_pair_dashboard_zscore",
+          "formula_verified": false,
+          "resolution": "5m",
+          "interpolated": false,
+          "observed_fraction": 0.22756569162121965,
+          "observed_points": 459,
+          "expected_points": 2017,
+          "max_gap_minutes": 5.0,
+          "last_label_at": "2026-12-12T13:25:00+00:00",
+          "reason": "FRESH_COMPLETE_MEANRETURN_HISTORY_REQUIRED",
+          "fallback_used": false,
+          "attempts": {
+            "5m": {
+              "status": "UNAVAILABLE",
+              "reason": "FRESH_COMPLETE_MEANRETURN_HISTORY_REQUIRED",
+              "observed_fraction": 0.22756569162121965,
+              "max_gap_minutes": 5.0
+            },
+            "15m": {
+              "status": "UNAVAILABLE",
+              "reason": "FRESH_COMPLETE_MEANRETURN_HISTORY_REQUIRED",
+              "observed_fraction": 0.22734026745913818,
+              "max_gap_minutes": 15.0
+            }
+          }
+        },
+        "b3_cost_review_candidate": false,
+        "b3_cost_status": "DATA_REQUIRED",
+        "meanreturn_required": false,
+        "meanreturn_confirmed": false,
+        "stage_use_pct": "50",
+        "blocking_reasons": [
+          "FEE_MODEL_REVIEW_EXPIRED",
+          "FRESH_B3_EVIDENCE_REQUIRED"
+        ],
+        "alignment_bonus_pp": "0",
+        "effective_use_pct": "50",
+        "target_symbol": null
+      },
+      {
+        "underlying_symbol": "SOL",
+        "direction": "down",
+        "confirmation_stage": 1,
+        "meanreturn": {
+          "pair": "SOL/EUR",
+          "status": "UNAVAILABLE",
+          "direction": null,
+          "z_score": null,
+          "observed_at": null,
+          "lookback": "7D",
+          "strong_zone": 2.0,
+          "basis": "existing_EUR_pair_dashboard_zscore",
+          "formula_verified": false,
+          "resolution": "5m",
+          "interpolated": false,
+          "observed_fraction": 0.22756569162121965,
+          "observed_points": 459,
+          "expected_points": 2017,
+          "max_gap_minutes": 5.0,
+          "last_label_at": "2026-12-12T13:25:00+00:00",
+          "reason": "FRESH_COMPLETE_MEANRETURN_HISTORY_REQUIRED",
+          "fallback_used": false,
+          "attempts": {
+            "5m": {
+              "status": "UNAVAILABLE",
+              "reason": "FRESH_COMPLETE_MEANRETURN_HISTORY_REQUIRED",
+              "observed_fraction": 0.22756569162121965,
+              "max_gap_minutes": 5.0
+            },
+            "15m": {
+              "status": "UNAVAILABLE",
+              "reason": "FRESH_COMPLETE_MEANRETURN_HISTORY_REQUIRED",
+              "observed_fraction": 0.22734026745913818,
+              "max_gap_minutes": 15.0
+            }
+          }
+        },
+        "b3_cost_review_candidate": false,
+        "b3_cost_status": "DATA_REQUIRED",
+        "meanreturn_required": true,
+        "meanreturn_confirmed": false,
+        "stage_use_pct": "20",
+        "blocking_reasons": [
+          "CONFIRMING_EUR_MEANRETURN_REQUIRED",
+          "FEE_MODEL_REVIEW_EXPIRED",
+          "FRESH_B3_EVIDENCE_REQUIRED"
+        ],
+        "alignment_bonus_pp": "0",
+        "effective_use_pct": "20",
+        "target_symbol": null
+      }
+    ],
+    "reference_allocation": null,
+    "execution_blockers": [
+      "NATIVE_EXECUTION_QUOTES_REQUIRED",
+      "ACTUAL_PRODUCT_LEVERAGE_AND_RESET_STRESS_REQUIRED",
+      "NET_SWITCH_COST_EVIDENCE_REQUIRED"
+    ],
+    "blocking_reasons": [
+      "MATCHING_PRODUCT_BALANCES_REQUIRED"
+    ],
+    "all_three_aligned": false,
+    "correlation_scale": "0.6005547703509136265700646657",
+    "correlation_policy": "B3_max_absolute_pair_correlation_scale",
+    "limitations": [
+      "linear_stress_screen_is_not_issuer_path_or_guaranteed_loss_bound",
+      "reference_fees_exclude_unobserved_execution_spread",
+      "possible_sales_are_conditional_not_spendable_cash",
+      "all_three_alignment_does_not_remove_correlation_risk"
+    ],
+    "valid_until": "2026-12-12T13:36:01.789777+00:00",
+    "history": {
+      "BTC": {
+        "mode": "EXISTING_PAIR_HISTORY",
+        "points_added": 0,
+        "missing_after": null,
+        "quality_limits_unchanged": true,
+        "historical_availability_verified": false,
+        "accounting_eligible": false
+      },
+      "ETH": {
+        "mode": "EXISTING_PAIR_HISTORY",
+        "points_added": 0,
+        "missing_after": null,
+        "quality_limits_unchanged": true,
+        "historical_availability_verified": false,
+        "accounting_eligible": false
+      },
+      "SOL": {
+        "mode": "EXISTING_PAIR_HISTORY",
+        "points_added": 0,
+        "missing_after": null,
+        "quality_limits_unchanged": true,
+        "historical_availability_verified": false,
+        "accounting_eligible": false
+      }
+    },
+    "funding": {
+      "api_available_eur": "24.1",
+      "cash_plus_eur": "0",
+      "planning_available_eur": "24.1",
+      "cash_plus_status": "RECONFIRMATION_REQUIRED",
+      "cash_plus_api_verified": false,
+      "quote_required": true,
+      "total_counted_once": true
+    },
+    "projection_sha256": "5c4e06caf16558b5447bab76750c80d2c06ffaa6e8311044cea3ef2c39cdee62"
+  }
+}
