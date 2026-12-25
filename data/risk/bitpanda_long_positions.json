@@ -1,0 +1,2167 @@
+{
+  "schema_version": 2,
+  "snapshot_id": "20261225T093047Z",
+  "status": "ok",
+  "source_generated_at": "2026-12-25T09:30:47.364927+00:00",
+  "report": {
+    "schema_version": 1,
+    "report_type": "bitpanda_long_positions",
+    "snapshot_id": "20261225T092513Z",
+    "source_generated_at": "2026-12-25T09:25:13.448210+00:00",
+    "generated_at": "2026-12-25T09:30:47.531285+00:00",
+    "valuation_age_seconds": 334.083075,
+    "valuation_fresh_15m": true,
+    "mode": "READ_ONLY_CURRENT_ARCHIVES",
+    "status": "REVIEW_REQUIRED",
+    "inventory_coverage": {
+      "status": "CAPTURED_PORTFOLIO_CLASSIFIED",
+      "classification_basis": "native_catalogue_symbol_2L_suffix_and_reviewed_product_ids",
+      "asset_classes_without_2L_labels_proven_complete": false,
+      "paginated": false,
+      "unclassified_rows": 0,
+      "candidates": [
+        {
+          "asset_id": "1ed5e973-6cac-646e-b114-3a29a52737c3",
+          "symbol": "BTC2L",
+          "components": 1,
+          "reported_component_amounts": [
+            "0.20751495"
+          ],
+          "identity_verified": true
+        },
+        {
+          "asset_id": "1ed5e973-73cc-6578-847f-3a29a52737c3",
+          "symbol": "ETH2L",
+          "components": 1,
+          "reported_component_amounts": [
+            "0.00051934"
+          ],
+          "identity_verified": true
+        },
+        {
+          "asset_id": "1edaeaf7-6e9b-6c5e-bb27-4a8b18153f58",
+          "symbol": "SOL2L",
+          "components": 1,
+          "reported_component_amounts": [
+            "0.00049426"
+          ],
+          "identity_verified": true
+        }
+      ],
+      "verified_fiat_rows_excluded": 1
+    },
+    "positions": [
+      {
+        "symbol": "BTC2L",
+        "asset_id": "1ed5e973-6cac-646e-b114-3a29a52737c3",
+        "underlying_symbol": "BTC",
+        "product_type": "cfd_long_2x",
+        "access_channel": "bitpanda_native",
+        "position_state": "OPEN",
+        "amount": "0.20751495",
+        "fifo_amount": "0.20751495000000000794",
+        "current_value_eur": "42.58",
+        "valuation_at": "2026-12-25T09:25:13.448210+00:00",
+        "open_cost_basis_eur": "40.041546721686428256",
+        "realized_cost_basis_eur": "414.958453278313555976",
+        "realized_pnl_eur": "-19.99845327831355865352",
+        "realized_pnl_pct": "-4.819386885679504795084718588",
+        "unrealized_pnl_eur": "2.538453278313571744",
+        "unrealized_pnl_pct": "6.339548509345544598471919207",
+        "percentage_bases": {
+          "realized": "FIFO_cost_basis_of_sold_lots",
+          "unrealized": "FIFO_cost_basis_of_open_lots"
+        },
+        "quantity_status": "MATCH",
+        "valuation_quantity_time_consistent": true,
+        "available_records_validated": false,
+        "accounting_validated": false,
+        "history_status": "AVAILABLE_RECORDS_PROCESSED_START_UNKNOWN",
+        "cost_basis_status": "DOCUMENTED_RECORDED_COUNTERVALUES",
+        "costs_status": "UNVERIFIED_NO_ADDITIONAL_DEDUCTION",
+        "validation_blockers": [
+          "FEES_SPREAD_MEANING_UNVERIFIED",
+          "HISTORY_START_NOT_PROVEN"
+        ],
+        "transaction_count": 36,
+        "closed_lot_count": 32,
+        "closed_lots": [
+          {
+            "closed_amount": 0.04139919,
+            "entry_time": "2026-11-15T17:52:14.765000+00:00",
+            "exit_time": "2026-11-18T19:08:07.573000+00:00",
+            "entry_cost_basis_eur": 15.0,
+            "exit_value_eur": 14.080701959174146,
+            "fee_eur": 0.0,
+            "net_pnl_eur": -0.9192980408258542
+          },
+          {
+            "closed_amount": 0.03210423,
+            "entry_time": "2026-11-17T15:38:09.998000+00:00",
+            "exit_time": "2026-11-18T19:08:07.573000+00:00",
+            "entry_cost_basis_eur": 11.66003935852519,
+            "exit_value_eur": 10.919298040825854,
+            "fee_eur": 0.0,
+            "net_pnl_eur": -0.7407413176993352
+          },
+          {
+            "closed_amount": 0.03672965,
+            "entry_time": "2026-11-17T15:38:09.998000+00:00",
+            "exit_time": "2026-11-24T07:34:22.078000+00:00",
+            "entry_cost_basis_eur": 13.33996064147481,
+            "exit_value_eur": 11.54579061861781,
+            "fee_eur": 0.0,
+            "net_pnl_eur": -1.794170022857001
+          },
+          {
+            "closed_amount": 0.05870681999999999,
+            "entry_time": "2026-11-21T23:09:02.667000+00:00",
+            "exit_time": "2026-11-24T07:34:22.078000+00:00",
+            "entry_cost_basis_eur": 18.367009050097938,
+            "exit_value_eur": 18.45420938138219,
+            "fee_eur": 0.0,
+            "net_pnl_eur": 0.08720033128425086
+          },
+          {
+            "closed_amount": 0.10110913000000002,
+            "entry_time": "2026-11-21T23:09:02.667000+00:00",
+            "exit_time": "2026-11-24T10:35:17.358000+00:00",
+            "entry_cost_basis_eur": 31.632990949902062,
+            "exit_value_eur": 31.00999371881975,
+            "fee_eur": 0.0,
+            "net_pnl_eur": -0.6229972310823122
+          },
+          {
+            "closed_amount": 0.01300954999999998,
+            "entry_time": "2026-11-23T14:27:04.289000+00:00",
+            "exit_time": "2026-11-24T10:35:17.358000+00:00",
+            "entry_cost_basis_eur": 4.613333598109773,
+            "exit_value_eur": 3.990006281180253,
+            "fee_eur": 0.0,
+            "net_pnl_eur": -0.6233273169295201
+          },
+          {
+            "closed_amount": 0.08192053,
+            "entry_time": "2026-11-23T14:27:04.289000+00:00",
+            "exit_time": "2026-11-24T15:47:41.612000+00:00",
+            "entry_cost_basis_eur": 29.049946648728064,
+            "exit_value_eur": 25.0,
+            "fee_eur": 0.0,
+            "net_pnl_eur": -4.0499466487280635
+          },
+          {
+            "closed_amount": 0.01722188,
+            "entry_time": "2026-11-23T14:27:04.289000+00:00",
+            "exit_time": "2026-11-25T16:08:50.715000+00:00",
+            "entry_cost_basis_eur": 6.107073467307851,
+            "exit_value_eur": 5.0,
+            "fee_eur": 0.0,
+            "net_pnl_eur": -1.1070734673078508
+          },
+          {
+            "closed_amount": 0.0006476000000000086,
+            "entry_time": "2026-11-23T14:27:04.289000+00:00",
+            "exit_time": "2026-11-25T21:30:21.015000+00:00",
+            "entry_cost_basis_eur": 0.2296462858543098,
+            "exit_value_eur": 0.1997219213829693,
+            "fee_eur": 0.0,
+            "net_pnl_eur": -0.029924364471340503
+          },
+          {
+            "closed_amount": 0.09630339999999998,
+            "entry_time": "2026-11-25T19:46:03.314000+00:00",
+            "exit_time": "2026-11-25T21:30:21.015000+00:00",
+            "entry_cost_basis_eur": 29.564868393395958,
+            "exit_value_eur": 29.70027807861703,
+            "fee_eur": 0.0,
+            "net_pnl_eur": 0.13540968522107022
+          },
+          {
+            "closed_amount": 0.0014173800000000097,
+            "entry_time": "2026-11-25T19:46:03.314000+00:00",
+            "exit_time": "2026-11-27T21:25:26.552000+00:00",
+            "entry_cost_basis_eur": 0.4351316066040418,
+            "exit_value_eur": 0.431469356435737,
+            "fee_eur": 0.0,
+            "net_pnl_eur": -0.003662250168304848
+          },
+          {
+            "closed_amount": 0.06343627,
+            "entry_time": "2026-11-26T10:33:15.394000+00:00",
+            "exit_time": "2026-11-27T21:25:26.552000+00:00",
+            "entry_cost_basis_eur": 20.0,
+            "exit_value_eur": 19.31084577994854,
+            "fee_eur": 0.0,
+            "net_pnl_eur": -0.68915422005146
+          },
+          {
+            "closed_amount": 0.03369656999999998,
+            "entry_time": "2026-11-26T12:13:18.484000+00:00",
+            "exit_time": "2026-11-27T21:25:26.552000+00:00",
+            "entry_cost_basis_eur": 10.598588036303822,
+            "exit_value_eur": 10.257684863615722,
+            "fee_eur": 0.0,
+            "net_pnl_eur": -0.34090317268809933
+          },
+          {
+            "closed_amount": 0.04578706000000002,
+            "entry_time": "2026-11-26T12:13:18.484000+00:00",
+            "exit_time": "2026-11-28T18:46:58.898000+00:00",
+            "entry_cost_basis_eur": 14.401411963696178,
+            "exit_value_eur": 13.775252804454821,
+            "fee_eur": 0.0,
+            "net_pnl_eur": -0.6261591592413573
+          },
+          {
+            "closed_amount": 0.020690209999999987,
+            "entry_time": "2026-11-27T09:18:12.486000+00:00",
+            "exit_time": "2026-11-28T18:46:58.898000+00:00",
+            "entry_cost_basis_eur": 6.725838345514735,
+            "exit_value_eur": 6.224747195545179,
+            "fee_eur": 0.0,
+            "net_pnl_eur": -0.5010911499695556
+          },
+          {
+            "closed_amount": 0.06869045,
+            "entry_time": "2026-11-27T09:18:12.486000+00:00",
+            "exit_time": "2026-11-30T07:13:42.463000+00:00",
+            "entry_cost_basis_eur": 22.32944289017187,
+            "exit_value_eur": 21.0,
+            "fee_eur": 0.0,
+            "net_pnl_eur": -1.329442890171869
+          },
+          {
+            "closed_amount": 0.0029061700000000135,
+            "entry_time": "2026-11-27T09:18:12.486000+00:00",
+            "exit_time": "2026-12-04T14:30:21.683000+00:00",
+            "entry_cost_basis_eur": 0.9447187643133965,
+            "exit_value_eur": 0.6703306855440252,
+            "fee_eur": 0.0,
+            "net_pnl_eur": -0.2743880787693713
+          },
+          {
+            "closed_amount": 0.06339005,
+            "entry_time": "2026-12-01T08:45:14.037000+00:00",
+            "exit_time": "2026-12-04T14:30:21.683000+00:00",
+            "entry_cost_basis_eur": 20.0,
+            "exit_value_eur": 14.621407444564444,
+            "fee_eur": 0.0,
+            "net_pnl_eur": -5.3785925554355565
+          },
+          {
+            "closed_amount": 0.09845001999999997,
+            "entry_time": "2026-12-04T12:46:55.016000+00:00",
+            "exit_time": "2026-12-04T14:30:21.683000+00:00",
+            "entry_cost_basis_eur": 23.47571688553485,
+            "exit_value_eur": 22.70826186989153,
+            "fee_eur": 0.0,
+            "net_pnl_eur": -0.7674550156433213
+          },
+          {
+            "closed_amount": 0.027360860000000042,
+            "entry_time": "2026-12-04T12:46:55.016000+00:00",
+            "exit_time": "2026-12-06T11:51:55.727000+00:00",
+            "entry_cost_basis_eur": 6.524283114465149,
+            "exit_value_eur": 4.7887233299398,
+            "fee_eur": 0.0,
+            "net_pnl_eur": -1.735559784525349
+          },
+          {
+            "closed_amount": 0.07805509999999996,
+            "entry_time": "2026-12-05T18:35:16.298000+00:00",
+            "exit_time": "2026-12-06T11:51:55.727000+00:00",
+            "entry_cost_basis_eur": 12.878908877072117,
+            "exit_value_eur": 13.661276670060198,
+            "fee_eur": 0.0,
+            "net_pnl_eur": 0.7823677929880812
+          },
+          {
+            "closed_amount": 0.04315874000000004,
+            "entry_time": "2026-12-05T18:35:16.298000+00:00",
+            "exit_time": "2026-12-06T13:05:40.534000+00:00",
+            "entry_cost_basis_eur": 7.121091122927883,
+            "exit_value_eur": 7.994642790476199,
+            "fee_eur": 0.0,
+            "net_pnl_eur": 0.8735516675483161
+          },
+          {
+            "closed_amount": 0.061841259999999953,
+            "entry_time": "2026-12-05T19:44:39.401000+00:00",
+            "exit_time": "2026-12-06T13:05:40.534000+00:00",
+            "entry_cost_basis_eur": 9.93318527020877,
+            "exit_value_eur": 11.455357209523802,
+            "fee_eur": 0.0,
+            "net_pnl_eur": 1.5221719393150313
+          },
+          {
+            "closed_amount": 0.00041597000000004325,
+            "entry_time": "2026-12-05T19:44:39.401000+00:00",
+            "exit_time": "2026-12-08T16:12:12.003000+00:00",
+            "entry_cost_basis_eur": 0.06681472979122915,
+            "exit_value_eur": 0.07459723554270234,
+            "fee_eur": 0.0,
+            "net_pnl_eur": 0.007782505751473184
+          },
+          {
+            "closed_amount": 0.055346149999999955,
+            "entry_time": "2026-12-08T12:40:52.251000+00:00",
+            "exit_time": "2026-12-08T16:12:12.003000+00:00",
+            "entry_cost_basis_eur": 10.682233201014963,
+            "exit_value_eur": 9.925402764457298,
+            "fee_eur": 0.0,
+            "net_pnl_eur": -0.7568304365576655
+          },
+          {
+            "closed_amount": 0.07418236000000006,
+            "entry_time": "2026-12-08T12:40:52.251000+00:00",
+            "exit_time": "2026-12-09T14:31:25.326000+00:00",
+            "entry_cost_basis_eur": 14.317766798985037,
+            "exit_value_eur": 15.083286457796147,
+            "fee_eur": 0.0,
+            "net_pnl_eur": 0.76551965881111
+          },
+          {
+            "closed_amount": 0.12195476999999993,
+            "entry_time": "2026-12-09T13:47:04.934000+00:00",
+            "exit_time": "2026-12-09T14:31:25.326000+00:00",
+            "entry_cost_basis_eur": 24.999999999999986,
+            "exit_value_eur": 24.796713542203854,
+            "fee_eur": 0.0,
+            "net_pnl_eur": -0.20328645779613197
+          },
+          {
+            "closed_amount": 0.11752,
+            "entry_time": "2026-12-15T09:55:06.543000+00:00",
+            "exit_time": "2026-12-15T19:14:03.813000+00:00",
+            "entry_cost_basis_eur": 19.992671168533523,
+            "exit_value_eur": 20.2,
+            "fee_eur": 0.0,
+            "net_pnl_eur": 0.20732883146647652
+          },
+          {
+            "closed_amount": 4.3080000000000895e-05,
+            "entry_time": "2026-12-15T09:55:06.543000+00:00",
+            "exit_time": "2026-12-21T20:16:37.118000+00:00",
+            "entry_cost_basis_eur": 0.007328831466477226,
+            "exit_value_eur": 0.007155260053308799,
+            "fee_eur": 0.0,
+            "net_pnl_eur": -0.00017357141316842652
+          },
+          {
+            "closed_amount": 0.08418715,
+            "entry_time": "2026-12-20T22:09:31.412000+00:00",
+            "exit_time": "2026-12-21T20:16:37.118000+00:00",
+            "entry_cost_basis_eur": 15.22430386778947,
+            "exit_value_eur": 13.98284473994669,
+            "fee_eur": 0.0,
+            "net_pnl_eur": -1.241459127842779
+          },
+          {
+            "closed_amount": 0.02640858,
+            "entry_time": "2026-12-20T22:09:31.412000+00:00",
+            "exit_time": "2026-12-22T18:20:20.072000+00:00",
+            "entry_cost_basis_eur": 4.7756961322105305,
+            "exit_value_eur": 4.430252318133111,
+            "fee_eur": 0.0,
+            "net_pnl_eur": -0.3454438140774192
+          },
+          {
+            "closed_amount": 0.057581419999999994,
+            "entry_time": "2026-12-21T09:33:04.709000+00:00",
+            "exit_time": "2026-12-22T18:20:20.072000+00:00",
+            "entry_cost_basis_eur": 9.958453278313572,
+            "exit_value_eur": 9.65974768186689,
+            "fee_eur": 0.0,
+            "net_pnl_eur": -0.29870559644668226
+          }
+        ],
+        "nominal_2x_reference_exposure_eur": "85.16",
+        "actual_effective_exposure_eur": null,
+        "exposure_basis": "nominal_2x_reference_not_measured_intraday_leverage",
+        "market_history": {
+          "basis": "observed_bitpanda_product_EUR",
+          "asset_id": "1ed5e973-6cac-646e-b114-3a29a52737c3",
+          "timestamp_basis": "collector_observation_not_exact_exchange_trade_time",
+          "evaluated_at": "2026-12-25T09:25:13.448210+00:00",
+          "closed_through": "2026-12-25T09:15:00+00:00",
+          "bar_minutes": 15,
+          "last_observation_at": "2026-12-25T09:20:10.630544+00:00",
+          "age_seconds": 302.817666,
+          "rejected_rows": 2,
+          "windows": {
+            "1": {
+              "status": "AVAILABLE",
+              "observed_points": 5,
+              "expected_points": 5,
+              "observed_fraction": 1.0,
+              "filled_points": 0,
+              "direction": "up",
+              "change_pct": 0.6187719147008108,
+              "log_slope_pct_per_day": 23.05874569709117,
+              "r2": 0.455144893805436,
+              "max_drawdown_pct": -0.7576491135709906,
+              "realized_volatility_pct_per_sqrt_day": 6.432759083491371
+            },
+            "18": {
+              "status": "AVAILABLE",
+              "observed_points": 71,
+              "expected_points": 73,
+              "observed_fraction": 0.9726027397260274,
+              "filled_points": 0,
+              "direction": "up",
+              "change_pct": 2.5870138209292293,
+              "log_slope_pct_per_day": 4.26828917494858,
+              "r2": 0.26523917026612165,
+              "max_drawdown_pct": -5.5294122865762745,
+              "realized_volatility_pct_per_sqrt_day": 5.75714998180557
+            },
+            "72": {
+              "status": "AVAILABLE",
+              "observed_points": 287,
+              "expected_points": 289,
+              "observed_fraction": 0.9930795847750865,
+              "filled_points": 0,
+              "direction": "up",
+              "change_pct": 18.526493467038186,
+              "log_slope_pct_per_day": 5.009240089710638,
+              "r2": 0.7547658124505019,
+              "max_drawdown_pct": -10.679783890665151,
+              "realized_volatility_pct_per_sqrt_day": 6.704951755412586
+            }
+          },
+          "forecast_calibrated": false,
+          "synthetic_prices_used": false,
+          "limitations": [
+            "descriptive_historical_statistics",
+            "sampled_drawdown_can_miss_intrabar_losses",
+            "one_hour_has_only_four_returns",
+            "embedded_product_costs_not_deducted_again"
+          ]
+        },
+        "trade_fee_breakdown": {
+          "schema_version": 1,
+          "scope": "RECORDED_PRODUCT_TRADES",
+          "separate_financing_costs_eur": null,
+          "all_costs_net_eur": null,
+          "recorded_buy_outlay_eur": "455.0",
+          "status": "PARTIAL_TRADE_FEES",
+          "evidence_counts": {
+            "included_native": 31,
+            "unresolved": 5
+          },
+          "realized": {
+            "status": "INCOMPLETE",
+            "product_price_pnl_eur": null,
+            "trade_fees_eur": null,
+            "evidenced_trade_fees_eur": "3.0900000000",
+            "after_trade_fees_eur": null,
+            "unknown_trade_count": 5
+          },
+          "unrealized": {
+            "status": "RECONCILED_TRADE_FEES",
+            "product_price_pnl_eur": "2.538453278313571744",
+            "trade_fees_eur": "0E-10",
+            "evidenced_trade_fees_eur": "0E-10",
+            "after_trade_fees_eur": "2.538453278313571744",
+            "unknown_trade_count": 0
+          }
+        }
+      },
+      {
+        "symbol": "ETH2L",
+        "asset_id": "1ed5e973-73cc-6578-847f-3a29a52737c3",
+        "underlying_symbol": "ETH",
+        "product_type": "cfd_long_2x",
+        "access_channel": "bitpanda_native",
+        "position_state": "OPEN",
+        "amount": "0.00051934",
+        "fifo_amount": "0.0005193399999998682",
+        "current_value_eur": "0.01",
+        "valuation_at": "2026-12-25T09:25:13.448210+00:00",
+        "open_cost_basis_eur": "0.014921039361738053",
+        "realized_cost_basis_eur": "89.98507896063826025",
+        "realized_pnl_eur": "-9.23507896063826129",
+        "realized_pnl_pct": "-10.26290032448370402222481919",
+        "unrealized_pnl_eur": "-0.004921039361738053",
+        "unrealized_pnl_pct": "-32.98054004439563206367803848",
+        "percentage_bases": {
+          "realized": "FIFO_cost_basis_of_sold_lots",
+          "unrealized": "FIFO_cost_basis_of_open_lots"
+        },
+        "quantity_status": "MATCH",
+        "valuation_quantity_time_consistent": true,
+        "available_records_validated": false,
+        "accounting_validated": false,
+        "history_status": "AVAILABLE_RECORDS_PROCESSED_START_UNKNOWN",
+        "cost_basis_status": "DOCUMENTED_RECORDED_COUNTERVALUES",
+        "costs_status": "UNVERIFIED_NO_ADDITIONAL_DEDUCTION",
+        "validation_blockers": [
+          "FEES_SPREAD_MEANING_UNVERIFIED",
+          "HISTORY_START_NOT_PROVEN"
+        ],
+        "transaction_count": 9,
+        "closed_lot_count": 8,
+        "closed_lots": [
+          {
+            "closed_amount": 0.44353892,
+            "entry_time": "2026-11-17T07:20:44.396000+00:00",
+            "exit_time": "2026-11-18T19:09:56.971000+00:00",
+            "entry_cost_basis_eur": 15.0,
+            "exit_value_eur": 13.827406626380572,
+            "fee_eur": 0.0,
+            "net_pnl_eur": -1.1725933736194278
+          },
+          {
+            "closed_amount": 0.037613039999999986,
+            "entry_time": "2026-11-17T15:40:21.190000+00:00",
+            "exit_time": "2026-11-18T19:09:56.971000+00:00",
+            "entry_cost_basis_eur": 1.232602489609912,
+            "exit_value_eur": 1.1725933736194274,
+            "fee_eur": 0.0,
+            "net_pnl_eur": -0.06000911599048453
+          },
+          {
+            "closed_amount": 0.42011409,
+            "entry_time": "2026-11-17T15:40:21.190000+00:00",
+            "exit_time": "2026-11-24T11:34:16.336000+00:00",
+            "entry_cost_basis_eur": 13.767397510390088,
+            "exit_value_eur": 11.88708283850283,
+            "fee_eur": 0.0,
+            "net_pnl_eur": -1.880314671887259
+          },
+          {
+            "closed_amount": 0.28672727,
+            "entry_time": "2026-11-23T07:18:33.008000+00:00",
+            "exit_time": "2026-11-24T11:34:16.336000+00:00",
+            "entry_cost_basis_eur": 8.532876045361418,
+            "exit_value_eur": 8.11291716149717,
+            "fee_eur": 0.0,
+            "net_pnl_eur": -0.41995888386424696
+          },
+          {
+            "closed_amount": 0.53747225,
+            "entry_time": "2026-11-23T07:18:33.008000+00:00",
+            "exit_time": "2026-11-24T15:48:06.022000+00:00",
+            "entry_cost_basis_eur": 15.994935141925996,
+            "exit_value_eur": 15.0,
+            "fee_eur": 0.0,
+            "net_pnl_eur": -0.9949351419259962
+          },
+          {
+            "closed_amount": 0.18015682,
+            "entry_time": "2026-11-23T07:18:33.008000+00:00",
+            "exit_time": "2026-11-25T16:09:23.301000+00:00",
+            "entry_cost_basis_eur": 5.36138684606626,
+            "exit_value_eur": 4.85,
+            "fee_eur": 0.0,
+            "net_pnl_eur": -0.5113868460662605
+          },
+          {
+            "closed_amount": 0.0037232400000000165,
+            "entry_time": "2026-11-23T07:18:33.008000+00:00",
+            "exit_time": "2026-12-03T08:40:52.394000+00:00",
+            "entry_cost_basis_eur": 0.11080196664632425,
+            "exit_value_eur": 0.09206961263905195,
+            "fee_eur": 0.0,
+            "net_pnl_eur": -0.0187323540072723
+          },
+          {
+            "closed_amount": 1.04365725,
+            "entry_time": "2026-12-01T14:45:35.905000+00:00",
+            "exit_time": "2026-12-03T08:40:52.394000+00:00",
+            "entry_cost_basis_eur": 29.985078960638262,
+            "exit_value_eur": 25.807930387360948,
+            "fee_eur": 0.0,
+            "net_pnl_eur": -4.177148573277314
+          }
+        ],
+        "nominal_2x_reference_exposure_eur": "0.02",
+        "actual_effective_exposure_eur": null,
+        "exposure_basis": "nominal_2x_reference_not_measured_intraday_leverage",
+        "market_history": {
+          "basis": "observed_bitpanda_product_EUR",
+          "asset_id": "1ed5e973-73cc-6578-847f-3a29a52737c3",
+          "timestamp_basis": "collector_observation_not_exact_exchange_trade_time",
+          "evaluated_at": "2026-12-25T09:25:13.448210+00:00",
+          "closed_through": "2026-12-25T09:15:00+00:00",
+          "bar_minutes": 15,
+          "last_observation_at": "2026-12-25T09:20:12.895457+00:00",
+          "age_seconds": 300.552753,
+          "rejected_rows": 2,
+          "windows": {
+            "1": {
+              "status": "AVAILABLE",
+              "observed_points": 5,
+              "expected_points": 5,
+              "observed_fraction": 1.0,
+              "filled_points": 0,
+              "direction": "up",
+              "change_pct": 1.7338514980511421,
+              "log_slope_pct_per_day": 47.999575561653955,
+              "r2": 0.9076551078084577,
+              "max_drawdown_pct": -0.059339972498606564,
+              "realized_volatility_pct_per_sqrt_day": 4.292540275271781
+            },
+            "18": {
+              "status": "AVAILABLE",
+              "observed_points": 71,
+              "expected_points": 73,
+              "observed_fraction": 0.9726027397260274,
+              "filled_points": 0,
+              "direction": "up",
+              "change_pct": 0.918052371039968,
+              "log_slope_pct_per_day": 2.4242665054203827,
+              "r2": 0.09374065377729002,
+              "max_drawdown_pct": -6.308481449174641,
+              "realized_volatility_pct_per_sqrt_day": 5.023878447283417
+            },
+            "72": {
+              "status": "AVAILABLE",
+              "observed_points": 287,
+              "expected_points": 289,
+              "observed_fraction": 0.9930795847750865,
+              "filled_points": 0,
+              "direction": "up",
+              "change_pct": 15.04055093794876,
+              "log_slope_pct_per_day": 3.819383107705369,
+              "r2": 0.6824735523100465,
+              "max_drawdown_pct": -10.379278452941865,
+              "realized_volatility_pct_per_sqrt_day": 6.452738577190067
+            }
+          },
+          "forecast_calibrated": false,
+          "synthetic_prices_used": false,
+          "limitations": [
+            "descriptive_historical_statistics",
+            "sampled_drawdown_can_miss_intrabar_losses",
+            "one_hour_has_only_four_returns",
+            "embedded_product_costs_not_deducted_again"
+          ]
+        },
+        "trade_fee_breakdown": {
+          "schema_version": 1,
+          "scope": "RECORDED_PRODUCT_TRADES",
+          "separate_financing_costs_eur": null,
+          "all_costs_net_eur": null,
+          "recorded_buy_outlay_eur": "90.0",
+          "status": "RECONCILED_TRADE_FEES",
+          "evidence_counts": {
+            "included_native": 9
+          },
+          "realized": {
+            "status": "RECONCILED_TRADE_FEES",
+            "product_price_pnl_eur": "-8.42507896063826129",
+            "trade_fees_eur": "0.81",
+            "evidenced_trade_fees_eur": "0.81",
+            "after_trade_fees_eur": "-9.23507896063826129",
+            "unknown_trade_count": 0
+          },
+          "unrealized": {
+            "status": "RECONCILED_TRADE_FEES",
+            "product_price_pnl_eur": "-0.004921039361738053",
+            "trade_fees_eur": "0",
+            "evidenced_trade_fees_eur": "0",
+            "after_trade_fees_eur": "-0.004921039361738053",
+            "unknown_trade_count": 0
+          }
+        }
+      },
+      {
+        "symbol": "SOL2L",
+        "asset_id": "1edaeaf7-6e9b-6c5e-bb27-4a8b18153f58",
+        "underlying_symbol": "SOL",
+        "product_type": "cfd_long_2x",
+        "access_channel": "bitpanda_native",
+        "position_state": "OPEN",
+        "amount": "0.00049426",
+        "fifo_amount": "0.0004942599999998576",
+        "current_value_eur": "0.02",
+        "valuation_at": "2026-12-25T09:25:13.448210+00:00",
+        "open_cost_basis_eur": "0.017079020341640216",
+        "realized_cost_basis_eur": "224.98292097965835945",
+        "realized_pnl_eur": "-16.002920979658370758",
+        "realized_pnl_pct": "-7.112949245203044246173309030",
+        "unrealized_pnl_eur": "0.002920979658359784",
+        "unrealized_pnl_pct": "17.10273540244090017572694082",
+        "percentage_bases": {
+          "realized": "FIFO_cost_basis_of_sold_lots",
+          "unrealized": "FIFO_cost_basis_of_open_lots"
+        },
+        "quantity_status": "MATCH",
+        "valuation_quantity_time_consistent": true,
+        "available_records_validated": false,
+        "accounting_validated": false,
+        "history_status": "AVAILABLE_RECORDS_PROCESSED_START_UNKNOWN",
+        "cost_basis_status": "DOCUMENTED_RECORDED_COUNTERVALUES",
+        "costs_status": "UNVERIFIED_NO_ADDITIONAL_DEDUCTION",
+        "validation_blockers": [
+          "FEES_SPREAD_MEANING_UNVERIFIED",
+          "HISTORY_START_NOT_PROVEN"
+        ],
+        "transaction_count": 21,
+        "closed_lot_count": 20,
+        "closed_lots": [
+          {
+            "closed_amount": 0.14380736,
+            "entry_time": "2026-11-13T14:52:15.785000+00:00",
+            "exit_time": "2026-11-20T18:59:39.628000+00:00",
+            "entry_cost_basis_eur": 10.0,
+            "exit_value_eur": 7.255613926846821,
+            "fee_eur": 0.0,
+            "net_pnl_eur": -2.744386073153179
+          },
+          {
+            "closed_amount": 0.18065362,
+            "entry_time": "2026-11-15T19:58:30.386000+00:00",
+            "exit_time": "2026-11-20T18:59:39.628000+00:00",
+            "entry_cost_basis_eur": 10.0,
+            "exit_value_eur": 9.114644210194063,
+            "fee_eur": 0.0,
+            "net_pnl_eur": -0.8853557898059368
+          },
+          {
+            "closed_amount": 0.07194203000000002,
+            "entry_time": "2026-11-17T06:17:22.837000+00:00",
+            "exit_time": "2026-11-20T18:59:39.628000+00:00",
+            "entry_cost_basis_eur": 4.055016235953126,
+            "exit_value_eur": 3.6297418629591145,
+            "fee_eur": 0.0,
+            "net_pnl_eur": -0.42527437299401116
+          },
+          {
+            "closed_amount": 0.10547286999999997,
+            "entry_time": "2026-11-17T06:17:22.837000+00:00",
+            "exit_time": "2026-11-22T08:58:45.254000+00:00",
+            "entry_cost_basis_eur": 5.944983764046874,
+            "exit_value_eur": 5.413833639323554,
+            "fee_eur": 0.0,
+            "net_pnl_eur": -0.5311501247233199
+          },
+          {
+            "closed_amount": 0.26027897,
+            "entry_time": "2026-11-17T11:55:33.279000+00:00",
+            "exit_time": "2026-11-22T08:58:45.254000+00:00",
+            "entry_cost_basis_eur": 15.0,
+            "exit_value_eur": 13.35990045017725,
+            "fee_eur": 0.0,
+            "net_pnl_eur": -1.6400995498227502
+          },
+          {
+            "closed_amount": 0.023890240000000063,
+            "entry_time": "2026-11-21T23:08:22.369000+00:00",
+            "exit_time": "2026-11-22T08:58:45.254000+00:00",
+            "entry_cost_basis_eur": 1.250564329899433,
+            "exit_value_eur": 1.2262659104991978,
+            "fee_eur": 0.0,
+            "net_pnl_eur": -0.02429841940023514
+          },
+          {
+            "closed_amount": 0.3832437,
+            "entry_time": "2026-11-21T23:08:22.369000+00:00",
+            "exit_time": "2026-11-24T10:35:45.197000+00:00",
+            "entry_cost_basis_eur": 20.06136819381798,
+            "exit_value_eur": 20.0,
+            "fee_eur": 0.0,
+            "net_pnl_eur": -0.0613681938179802
+          },
+          {
+            "closed_amount": 0.2614909199999999,
+            "entry_time": "2026-11-21T23:08:22.369000+00:00",
+            "exit_time": "2026-11-24T15:46:53.477000+00:00",
+            "entry_cost_basis_eur": 13.688067476282587,
+            "exit_value_eur": 12.89718117015872,
+            "fee_eur": 0.0,
+            "net_pnl_eur": -0.7908863061238662
+          },
+          {
+            "closed_amount": 0.3467604100000001,
+            "entry_time": "2026-11-23T08:33:47.862000+00:00",
+            "exit_time": "2026-11-24T15:46:53.477000+00:00",
+            "entry_cost_basis_eur": 19.05863973654084,
+            "exit_value_eur": 17.10281882984128,
+            "fee_eur": 0.0,
+            "net_pnl_eur": -1.9558209066995609
+          },
+          {
+            "closed_amount": 0.017127479999999917,
+            "entry_time": "2026-11-23T08:33:47.862000+00:00",
+            "exit_time": "2026-11-28T22:52:59.623000+00:00",
+            "entry_cost_basis_eur": 0.9413602634591598,
+            "exit_value_eur": 0.8788750990557743,
+            "fee_eur": 0.0,
+            "net_pnl_eur": -0.062485164403385474
+          },
+          {
+            "closed_amount": 0.35314370000000006,
+            "entry_time": "2026-11-27T09:18:43.955000+00:00",
+            "exit_time": "2026-11-28T22:52:59.623000+00:00",
+            "entry_cost_basis_eur": 19.854384899311345,
+            "exit_value_eur": 18.121124900944224,
+            "fee_eur": 0.0,
+            "net_pnl_eur": -1.7332599983671209
+          },
+          {
+            "closed_amount": 0.0025900099999999204,
+            "entry_time": "2026-11-27T09:18:43.955000+00:00",
+            "exit_time": "2026-11-30T07:13:12.289000+00:00",
+            "entry_cost_basis_eur": 0.14561510068865502,
+            "exit_value_eur": 0.13863794870262725,
+            "fee_eur": 0.0,
+            "net_pnl_eur": -0.006977151986027774
+          },
+          {
+            "closed_amount": 0.37211373,
+            "entry_time": "2026-11-29T17:21:57.616000+00:00",
+            "exit_time": "2026-11-30T07:13:12.289000+00:00",
+            "entry_cost_basis_eur": 20.0,
+            "exit_value_eur": 19.918488427181693,
+            "fee_eur": 0.0,
+            "net_pnl_eur": -0.08151157281830734
+          },
+          {
+            "closed_amount": 0.3725692900000001,
+            "entry_time": "2026-11-30T00:39:53.186000+00:00",
+            "exit_time": "2026-11-30T07:13:12.289000+00:00",
+            "entry_cost_basis_eur": 19.735296918868112,
+            "exit_value_eur": 19.942873624115677,
+            "fee_eur": 0.0,
+            "net_pnl_eur": 0.20757670524756477
+          },
+          {
+            "closed_amount": 0.004997149999999895,
+            "entry_time": "2026-11-30T00:39:53.186000+00:00",
+            "exit_time": "2026-12-03T08:41:29.078000+00:00",
+            "entry_cost_basis_eur": 0.2647030811318878,
+            "exit_value_eur": 0.2333696393765017,
+            "fee_eur": 0.0,
+            "net_pnl_eur": -0.03133344175538608
+          },
+          {
+            "closed_amount": 0.3161982300000001,
+            "entry_time": "2026-12-01T11:30:33.380000+00:00",
+            "exit_time": "2026-12-03T08:41:29.078000+00:00",
+            "entry_cost_basis_eur": 17.800167179145223,
+            "exit_value_eur": 14.766630360623498,
+            "fee_eur": 0.0,
+            "net_pnl_eur": -3.033536818521725
+          },
+          {
+            "closed_amount": 0.21671512999999992,
+            "entry_time": "2026-12-01T11:30:33.380000+00:00",
+            "exit_time": "2026-12-07T20:25:17.403000+00:00",
+            "entry_cost_basis_eur": 12.199832820854777,
+            "exit_value_eur": 7.78990615704264,
+            "fee_eur": 0.0,
+            "net_pnl_eur": -4.409926663812137
+          },
+          {
+            "closed_amount": 0.4412276900000001,
+            "entry_time": "2026-12-05T20:20:46.399000+00:00",
+            "exit_time": "2026-12-07T20:25:17.403000+00:00",
+            "entry_cost_basis_eur": 14.801994484959266,
+            "exit_value_eur": 15.860093842957358,
+            "fee_eur": 0.0,
+            "net_pnl_eur": 1.058099357998092
+          },
+          {
+            "closed_amount": 0.005902279999999871,
+            "entry_time": "2026-12-05T20:20:46.399000+00:00",
+            "exit_time": "2026-12-19T10:41:47.427000+00:00",
+            "entry_cost_basis_eur": 0.19800551504073383,
+            "exit_value_eur": 0.21550091133173097,
+            "fee_eur": 0.0,
+            "net_pnl_eur": 0.01749539629099714
+          },
+          {
+            "closed_amount": 0.5782977200000001,
+            "entry_time": "2026-12-17T17:21:20.023000+00:00",
+            "exit_time": "2026-12-19T10:41:47.427000+00:00",
+            "entry_cost_basis_eur": 19.98292097965836,
+            "exit_value_eur": 21.114499088668264,
+            "fee_eur": 0.0,
+            "net_pnl_eur": 1.1315781090099044
+          }
+        ],
+        "nominal_2x_reference_exposure_eur": "0.04",
+        "actual_effective_exposure_eur": null,
+        "exposure_basis": "nominal_2x_reference_not_measured_intraday_leverage",
+        "market_history": {
+          "basis": "observed_bitpanda_product_EUR",
+          "asset_id": "1edaeaf7-6e9b-6c5e-bb27-4a8b18153f58",
+          "timestamp_basis": "collector_observation_not_exact_exchange_trade_time",
+          "evaluated_at": "2026-12-25T09:25:13.448210+00:00",
+          "closed_through": "2026-12-25T09:15:00+00:00",
+          "bar_minutes": 15,
+          "last_observation_at": "2026-12-25T09:20:20.224164+00:00",
+          "age_seconds": 293.224046,
+          "rejected_rows": 2,
+          "windows": {
+            "1": {
+              "status": "AVAILABLE",
+              "observed_points": 5,
+              "expected_points": 5,
+              "observed_fraction": 1.0,
+              "filled_points": 0,
+              "direction": "up",
+              "change_pct": 0.13750254121420724,
+              "log_slope_pct_per_day": 11.07196365672063,
+              "r2": 0.2596872043073917,
+              "max_drawdown_pct": -0.5331149552557757,
+              "realized_volatility_pct_per_sqrt_day": 5.17842847877424
+            },
+            "18": {
+              "status": "AVAILABLE",
+              "observed_points": 71,
+              "expected_points": 73,
+              "observed_fraction": 0.9726027397260274,
+              "filled_points": 0,
+              "direction": "up",
+              "change_pct": 0.9679490432233262,
+              "log_slope_pct_per_day": 4.540136872984778,
+              "r2": 0.2710363657286422,
+              "max_drawdown_pct": -6.003913869968169,
+              "realized_volatility_pct_per_sqrt_day": 5.0379216536955465
+            },
+            "72": {
+              "status": "AVAILABLE",
+              "observed_points": 286,
+              "expected_points": 289,
+              "observed_fraction": 0.9896193771626297,
+              "filled_points": 0,
+              "direction": "up",
+              "change_pct": 13.773958094769023,
+              "log_slope_pct_per_day": 3.77841776868098,
+              "r2": 0.6522947169592632,
+              "max_drawdown_pct": -12.160266389606145,
+              "realized_volatility_pct_per_sqrt_day": 6.7218821937834825
+            }
+          },
+          "forecast_calibrated": false,
+          "synthetic_prices_used": false,
+          "limitations": [
+            "descriptive_historical_statistics",
+            "sampled_drawdown_can_miss_intrabar_losses",
+            "one_hour_has_only_four_returns",
+            "embedded_product_costs_not_deducted_again"
+          ]
+        },
+        "trade_fee_breakdown": {
+          "schema_version": 1,
+          "scope": "RECORDED_PRODUCT_TRADES",
+          "separate_financing_costs_eur": null,
+          "all_costs_net_eur": null,
+          "recorded_buy_outlay_eur": "225.0",
+          "status": "PARTIAL_TRADE_FEES",
+          "evidence_counts": {
+            "included_native": 20,
+            "unresolved": 1
+          },
+          "realized": {
+            "status": "INCOMPLETE",
+            "product_price_pnl_eur": null,
+            "trade_fees_eur": null,
+            "evidenced_trade_fees_eur": "1.88000000",
+            "after_trade_fees_eur": null,
+            "unknown_trade_count": 1
+          },
+          "unrealized": {
+            "status": "RECONCILED_TRADE_FEES",
+            "product_price_pnl_eur": "0.002920979658359784",
+            "trade_fees_eur": "0E-8",
+            "evidenced_trade_fees_eur": "0E-8",
+            "after_trade_fees_eur": "0.002920979658359784",
+            "unknown_trade_count": 0
+          }
+        }
+      }
+    ],
+    "historically_closed_lots_retained": true,
+    "valuation_total_eur": "42.61",
+    "known_valuation_subtotal_eur": "42.61",
+    "valuation_total_complete": true,
+    "cross_asset": {
+      "schema_version": 1,
+      "version": "1.0.0",
+      "evaluated_at": "2026-12-25T09:25:13.448210+00:00",
+      "closed_through": "2026-12-25T09:15:00+00:00",
+      "bar_minutes": 15,
+      "status": "AVAILABLE",
+      "basis": "synchronized_observed_spot_EUR_log_returns",
+      "sources": {
+        "BTC": {
+          "asset_id": "b86c034b-efe3-11eb-b56f-0691764446a7",
+          "provider": "bitpanda",
+          "quote_currency": "EUR",
+          "last_closed_observation_at": "2026-12-25T09:13:15.808138+00:00"
+        },
+        "ETH": {
+          "asset_id": "b86c113a-efe3-11eb-b56f-0691764446a7",
+          "provider": "bitpanda",
+          "quote_currency": "EUR",
+          "last_closed_observation_at": "2026-12-25T09:13:18.738675+00:00"
+        },
+        "SOL": {
+          "asset_id": "b86da33d-efe3-11eb-b56f-0691764446a7",
+          "provider": "bitpanda",
+          "quote_currency": "EUR",
+          "last_closed_observation_at": "2026-12-25T09:13:22.582729+00:00"
+        }
+      },
+      "correlations": {
+        "BTC/ETH": {
+          "1": {
+            "status": "AVAILABLE",
+            "samples": 4,
+            "correlation": 0.8898382323423342,
+            "descriptive_only": true,
+            "statistical_significance_claimed": false,
+            "expected_returns": 4,
+            "observed_fraction": 1.0
+          },
+          "18": {
+            "status": "AVAILABLE",
+            "samples": 69,
+            "correlation": 0.8495848280205393,
+            "descriptive_only": true,
+            "statistical_significance_claimed": false,
+            "expected_returns": 72,
+            "observed_fraction": 0.9583333333333334
+          },
+          "72": {
+            "status": "AVAILABLE",
+            "samples": 285,
+            "correlation": 0.9013730444763962,
+            "descriptive_only": true,
+            "statistical_significance_claimed": false,
+            "expected_returns": 288,
+            "observed_fraction": 0.9895833333333334
+          }
+        },
+        "BTC/SOL": {
+          "1": {
+            "status": "AVAILABLE",
+            "samples": 4,
+            "correlation": 0.8789134003574418,
+            "descriptive_only": true,
+            "statistical_significance_claimed": false,
+            "expected_returns": 4,
+            "observed_fraction": 1.0
+          },
+          "18": {
+            "status": "AVAILABLE",
+            "samples": 69,
+            "correlation": 0.7893907301361756,
+            "descriptive_only": true,
+            "statistical_significance_claimed": false,
+            "expected_returns": 72,
+            "observed_fraction": 0.9583333333333334
+          },
+          "72": {
+            "status": "AVAILABLE",
+            "samples": 283,
+            "correlation": 0.8769827699843258,
+            "descriptive_only": true,
+            "statistical_significance_claimed": false,
+            "expected_returns": 288,
+            "observed_fraction": 0.9826388888888888
+          }
+        },
+        "ETH/SOL": {
+          "1": {
+            "status": "AVAILABLE",
+            "samples": 4,
+            "correlation": 0.9979410133380934,
+            "descriptive_only": true,
+            "statistical_significance_claimed": false,
+            "expected_returns": 4,
+            "observed_fraction": 1.0
+          },
+          "18": {
+            "status": "AVAILABLE",
+            "samples": 69,
+            "correlation": 0.8513629781297319,
+            "descriptive_only": true,
+            "statistical_significance_claimed": false,
+            "expected_returns": 72,
+            "observed_fraction": 0.9583333333333334
+          },
+          "72": {
+            "status": "AVAILABLE",
+            "samples": 283,
+            "correlation": 0.86378347727063,
+            "descriptive_only": true,
+            "statistical_significance_claimed": false,
+            "expected_returns": 288,
+            "observed_fraction": 0.9826388888888888
+          }
+        }
+      },
+      "btc_lead_lag": {
+        "ETH": {
+          "status": "NOT_VALIDATED",
+          "validated": false,
+          "lag_minutes": 60,
+          "training": {
+            "status": "AVAILABLE",
+            "samples": 189,
+            "correlation": 0.3088960702734985
+          },
+          "validation": {
+            "status": "AVAILABLE",
+            "samples": 90,
+            "correlation": 0.10973397894684246
+          },
+          "contemporaneous_training": {
+            "status": "AVAILABLE",
+            "samples": 192,
+            "correlation": 0.9179763577384388
+          },
+          "contemporaneous_validation": {
+            "status": "AVAILABLE",
+            "samples": 93,
+            "correlation": 0.8613284384942078
+          },
+          "reverse_validation": {
+            "status": "AVAILABLE",
+            "samples": 90,
+            "correlation": -0.03570208457843893
+          },
+          "validation_halves": [
+            {
+              "status": "AVAILABLE",
+              "samples": 42,
+              "correlation": 0.16586587154942578
+            },
+            {
+              "status": "AVAILABLE",
+              "samples": 48,
+              "correlation": 0.02718500139727583
+            }
+          ],
+          "selection": "older_48h_only",
+          "validation_hours": 24,
+          "forecast_calibrated": false,
+          "causality_claimed": false
+        },
+        "SOL": {
+          "status": "NOT_VALIDATED",
+          "validated": false,
+          "lag_minutes": 60,
+          "training": {
+            "status": "AVAILABLE",
+            "samples": 187,
+            "correlation": 0.22586690506477627
+          },
+          "validation": {
+            "status": "AVAILABLE",
+            "samples": 90,
+            "correlation": 0.08352262798462327
+          },
+          "contemporaneous_training": {
+            "status": "AVAILABLE",
+            "samples": 190,
+            "correlation": 0.9014758701365687
+          },
+          "contemporaneous_validation": {
+            "status": "AVAILABLE",
+            "samples": 93,
+            "correlation": 0.8057551269917849
+          },
+          "reverse_validation": {
+            "status": "AVAILABLE",
+            "samples": 90,
+            "correlation": 0.01628605158612421
+          },
+          "validation_halves": [
+            {
+              "status": "AVAILABLE",
+              "samples": 42,
+              "correlation": 0.08810780768833361
+            },
+            {
+              "status": "AVAILABLE",
+              "samples": 48,
+              "correlation": 0.07618092858431828
+            }
+          ],
+          "selection": "older_48h_only",
+          "validation_hours": 24,
+          "forecast_calibrated": false,
+          "causality_claimed": false
+        }
+      },
+      "filled_observations": 0,
+      "forecast_calibrated": false,
+      "limitations": [
+        "observational_not_causal",
+        "short_validation_window",
+        "no_multiple_testing_significance_claim",
+        "EUR_common_currency_effect",
+        "ticker_response_times_not_exact_trade_times"
+      ],
+      "evidence_sha256": "406f6b11827d0a17f528a621a1557623326cd9aebea6671f94d198079c7f3217"
+    },
+    "accounting_engine": "unchanged_Phase_A_existing_FIFO",
+    "orders_enabled": false,
+    "publication_performed": false,
+    "phase_b_complete": false,
+    "portfolio_risk_integrated": false,
+    "snapshot_source_generated_at": "2026-12-25T09:30:47.364927+00:00",
+    "accounting_at": "2026-12-25T09:25:13.448210+00:00",
+    "capture": {
+      "method": "stable_read_only_accounting_subset",
+      "api_files_scanned": 25375,
+      "api_files_with_known_2l_identifiers": 14021,
+      "short_only_api_files": 1377,
+      "copied_bytes": 3824572760,
+      "portfolio_sha256": "12fcafb60567d1905ba2620c9d51fdb59c9e90bebd83cfc5906cee5bfc2b0178",
+      "synthetic_transactions_created": false,
+      "canonical_import_performed": false,
+      "supplement_is_documentary_only": true,
+      "content_verification": "fresh_sha256_source_rechecks_not_timestamp_only"
+    },
+    "input_capture_attempt": 2,
+    "compute_seconds": 548.2885,
+    "native_short_accounting": {
+      "BTC1S": {
+        "observation_verified": true,
+        "symbol": "BTC1S",
+        "asset_id": "1ed5e973-70ff-6156-8348-3a29a52737c3",
+        "observed_at": "2026-12-25T09:25:13.448210+00:00",
+        "amount": "0.0003",
+        "current_value_eur": "0.01",
+        "quantity_status": "MATCH",
+        "costs_status": "UNVERIFIED_NO_ADDITIONAL_DEDUCTION",
+        "fifo_available": true,
+        "open_cost_basis_eur": "0.010501068126618662",
+        "realized_pnl_eur": "8.170501068126610650163",
+        "trade_fee_breakdown": {
+          "schema_version": 1,
+          "scope": "RECORDED_PRODUCT_TRADES",
+          "separate_financing_costs_eur": null,
+          "all_costs_net_eur": null,
+          "recorded_buy_outlay_eur": "690.0",
+          "status": "PARTIAL_TRADE_FEES",
+          "evidence_counts": {
+            "included_native": 44,
+            "unresolved": 3
+          },
+          "realized": {
+            "status": "INCOMPLETE",
+            "product_price_pnl_eur": null,
+            "trade_fees_eur": null,
+            "evidenced_trade_fees_eur": "6.24000000",
+            "after_trade_fees_eur": null,
+            "unknown_trade_count": 3
+          },
+          "unrealized": {
+            "status": "RECONCILED_TRADE_FEES",
+            "product_price_pnl_eur": "-0.000501068126618662",
+            "trade_fees_eur": "0E-8",
+            "evidenced_trade_fees_eur": "0E-8",
+            "after_trade_fees_eur": "-0.000501068126618662",
+            "unknown_trade_count": 0
+          }
+        }
+      },
+      "ETH1S": {
+        "observation_verified": true,
+        "symbol": "ETH1S",
+        "asset_id": "1ed5e973-76ac-6180-b638-3a29a52737c3",
+        "observed_at": "2026-12-25T09:25:13.448210+00:00",
+        "amount": "0.00580504",
+        "current_value_eur": "0.21",
+        "quantity_status": "MATCH",
+        "costs_status": "UNVERIFIED_NO_ADDITIONAL_DEDUCTION",
+        "fifo_available": true,
+        "open_cost_basis_eur": "0.27376387912584477",
+        "realized_pnl_eur": "4.103763879125841259",
+        "trade_fee_breakdown": {
+          "schema_version": 1,
+          "scope": "RECORDED_PRODUCT_TRADES",
+          "separate_financing_costs_eur": null,
+          "all_costs_net_eur": null,
+          "recorded_buy_outlay_eur": "280.0",
+          "status": "PARTIAL_TRADE_FEES",
+          "evidence_counts": {
+            "included_native": 20,
+            "unresolved": 1
+          },
+          "realized": {
+            "status": "INCOMPLETE",
+            "product_price_pnl_eur": null,
+            "trade_fees_eur": null,
+            "evidenced_trade_fees_eur": "2.45000000",
+            "after_trade_fees_eur": null,
+            "unknown_trade_count": 1
+          },
+          "unrealized": {
+            "status": "RECONCILED_TRADE_FEES",
+            "product_price_pnl_eur": "-0.06376387912584477",
+            "trade_fees_eur": "0E-8",
+            "evidenced_trade_fees_eur": "0E-8",
+            "after_trade_fees_eur": "-0.06376387912584477",
+            "unknown_trade_count": 0
+          }
+        }
+      },
+      "SOL1S": {
+        "observation_verified": true,
+        "symbol": "SOL1S",
+        "asset_id": "1edaeaf7-6d01-6394-ac01-4a8b18153f58",
+        "observed_at": "2026-12-25T09:25:13.448210+00:00",
+        "amount": "0.00082303",
+        "current_value_eur": "0.10",
+        "quantity_status": "MATCH",
+        "costs_status": "UNVERIFIED_NO_ADDITIONAL_DEDUCTION",
+        "fifo_available": true,
+        "open_cost_basis_eur": "0.09833124459735387",
+        "realized_pnl_eur": "0.50833124459735049",
+        "trade_fee_breakdown": {
+          "schema_version": 1,
+          "scope": "RECORDED_PRODUCT_TRADES",
+          "separate_financing_costs_eur": null,
+          "all_costs_net_eur": null,
+          "recorded_buy_outlay_eur": "130.0",
+          "status": "RECONCILED_TRADE_FEES",
+          "evidence_counts": {
+            "included_native": 12
+          },
+          "realized": {
+            "status": "RECONCILED_TRADE_FEES",
+            "product_price_pnl_eur": "1.82833124459735049",
+            "trade_fees_eur": "1.32",
+            "evidenced_trade_fees_eur": "1.32",
+            "after_trade_fees_eur": "0.50833124459735049",
+            "unknown_trade_count": 0
+          },
+          "unrealized": {
+            "status": "RECONCILED_TRADE_FEES",
+            "product_price_pnl_eur": "0.00166875540264613",
+            "trade_fees_eur": "0",
+            "evidenced_trade_fees_eur": "0",
+            "after_trade_fees_eur": "0.00166875540264613",
+            "unknown_trade_count": 0
+          }
+        }
+      }
+    },
+    "portfolio_risk": {
+      "schema_version": 1,
+      "version": "1.0.0-scoped-observed-risk",
+      "status": "AVAILABLE_SCOPED_ANALYSIS",
+      "covered_underlyings": [
+        "BTC",
+        "ETH",
+        "SOL"
+      ],
+      "whole_portfolio_complete": false,
+      "native_at": "2026-12-25T09:25:13.448210+00:00",
+      "canonical_positions_at": "2026-12-25T09:30:47.364927+00:00",
+      "evaluated_at": "2026-12-25T09:30:47.531285+00:00",
+      "valuation_time_skew_seconds": 333.916717,
+      "components": [
+        {
+          "symbol": "ETH",
+          "asset_id": "b86c113a-efe3-11eb-b56f-0691764446a7",
+          "underlying": "ETH",
+          "product_type": "spot",
+          "scope": "bitpanda_native",
+          "network": "bitpanda",
+          "component_key": "risk:c9f4a07e56d8a705923a5e9c",
+          "amount": "0.46435664",
+          "current_value_eur": "691.65",
+          "nominal_reference_factor": "1",
+          "nominal_reference_exposure_eur": "691.65",
+          "effective_exposure_eur": "691.65",
+          "effective_leverage_verified": true,
+          "return_basis": "observed_product_EUR"
+        },
+        {
+          "symbol": "BTC",
+          "asset_id": "b86c034b-efe3-11eb-b56f-0691764446a7",
+          "underlying": "BTC",
+          "product_type": "spot",
+          "scope": "bitpanda_native",
+          "network": "bitpanda",
+          "component_key": "risk:c501afedd07646fc348b69a4",
+          "amount": "0.00828847",
+          "current_value_eur": "387.62",
+          "nominal_reference_factor": "1",
+          "nominal_reference_exposure_eur": "387.62",
+          "effective_exposure_eur": "387.62",
+          "effective_leverage_verified": true,
+          "return_basis": "observed_product_EUR"
+        },
+        {
+          "symbol": "SOL",
+          "asset_id": "b86da33d-efe3-11eb-b56f-0691764446a7",
+          "underlying": "SOL",
+          "product_type": "spot",
+          "scope": "bitpanda_native",
+          "network": "bitpanda",
+          "component_key": "risk:cecc2dfe084449687529158a",
+          "amount": "2.43349104",
+          "current_value_eur": "140.61",
+          "nominal_reference_factor": "1",
+          "nominal_reference_exposure_eur": "140.61",
+          "effective_exposure_eur": "140.61",
+          "effective_leverage_verified": true,
+          "return_basis": "observed_product_EUR"
+        },
+        {
+          "symbol": "BTC2L",
+          "asset_id": "1ed5e973-6cac-646e-b114-3a29a52737c3",
+          "underlying": "BTC",
+          "product_type": "cfd_long",
+          "scope": "bitpanda_native",
+          "network": "bitpanda",
+          "component_key": "risk:38dc560951526dab6dfd8764",
+          "amount": "0.20751495",
+          "current_value_eur": "42.58",
+          "nominal_reference_factor": "2",
+          "nominal_reference_exposure_eur": "85.16",
+          "effective_exposure_eur": null,
+          "effective_leverage_verified": false,
+          "return_basis": "observed_product_EUR"
+        },
+        {
+          "symbol": "ETH1S",
+          "asset_id": "1ed5e973-76ac-6180-b638-3a29a52737c3",
+          "underlying": "ETH",
+          "product_type": "cfd_short",
+          "scope": "bitpanda_native",
+          "network": "bitpanda",
+          "component_key": "risk:ea5e5e67ae13b5230db588fe",
+          "amount": "0.00580504",
+          "current_value_eur": "0.21",
+          "nominal_reference_factor": "-1",
+          "nominal_reference_exposure_eur": "-0.21",
+          "effective_exposure_eur": null,
+          "effective_leverage_verified": false,
+          "return_basis": "observed_product_EUR"
+        },
+        {
+          "symbol": "SOL1S",
+          "asset_id": "1edaeaf7-6d01-6394-ac01-4a8b18153f58",
+          "underlying": "SOL",
+          "product_type": "cfd_short",
+          "scope": "bitpanda_native",
+          "network": "bitpanda",
+          "component_key": "risk:0831e402bc3da8e76b6e49b0",
+          "amount": "0.00082303",
+          "current_value_eur": "0.10",
+          "nominal_reference_factor": "-1",
+          "nominal_reference_exposure_eur": "-0.10",
+          "effective_exposure_eur": null,
+          "effective_leverage_verified": false,
+          "return_basis": "observed_product_EUR"
+        },
+        {
+          "symbol": "SOL2L",
+          "asset_id": "1edaeaf7-6e9b-6c5e-bb27-4a8b18153f58",
+          "underlying": "SOL",
+          "product_type": "cfd_long",
+          "scope": "bitpanda_native",
+          "network": "bitpanda",
+          "component_key": "risk:f6735207058b5f76e105986f",
+          "amount": "0.00049426",
+          "current_value_eur": "0.02",
+          "nominal_reference_factor": "2",
+          "nominal_reference_exposure_eur": "0.04",
+          "effective_exposure_eur": null,
+          "effective_leverage_verified": false,
+          "return_basis": "observed_product_EUR"
+        },
+        {
+          "symbol": "ETH2L",
+          "asset_id": "1ed5e973-73cc-6578-847f-3a29a52737c3",
+          "underlying": "ETH",
+          "product_type": "cfd_long",
+          "scope": "bitpanda_native",
+          "network": "bitpanda",
+          "component_key": "risk:bbfb6407166941725c5366a0",
+          "amount": "0.00051934",
+          "current_value_eur": "0.01",
+          "nominal_reference_factor": "2",
+          "nominal_reference_exposure_eur": "0.02",
+          "effective_exposure_eur": null,
+          "effective_leverage_verified": false,
+          "return_basis": "observed_product_EUR"
+        },
+        {
+          "symbol": "BTC1S",
+          "asset_id": "1ed5e973-70ff-6156-8348-3a29a52737c3",
+          "underlying": "BTC",
+          "product_type": "cfd_short",
+          "scope": "bitpanda_native",
+          "network": "bitpanda",
+          "component_key": "risk:659e37d1589f999d9884491d",
+          "amount": "0.0003",
+          "current_value_eur": "0.01",
+          "nominal_reference_factor": "-1",
+          "nominal_reference_exposure_eur": "-0.01",
+          "effective_exposure_eur": null,
+          "effective_leverage_verified": false,
+          "return_basis": "observed_product_EUR"
+        },
+        {
+          "symbol": "ETH",
+          "asset_id": null,
+          "underlying": "ETH",
+          "product_type": "spot",
+          "scope": "defi",
+          "network": "base",
+          "component_key": "risk:8de2ff73a20112e48639e02f",
+          "amount": "0.024202",
+          "current_value_eur": "36.09896912047454",
+          "nominal_reference_factor": "1",
+          "nominal_reference_exposure_eur": "36.09896912047454",
+          "effective_exposure_eur": "36.09896912047454",
+          "effective_leverage_verified": true,
+          "return_basis": "bitpanda_spot_EUR_proxy_for_canonical_DeFi_value"
+        }
+      ],
+      "groups": {
+        "BTC": {
+          "spot_value_eur": "387.62",
+          "long_value_eur": "42.58",
+          "short_value_eur": "0.01",
+          "covered_value_eur": "430.21",
+          "nominal_gross_reference_eur": "472.79",
+          "nominal_net_reference_eur": "472.77",
+          "effective_net_exposure_eur": null,
+          "netting_implies_hedge": false
+        },
+        "ETH": {
+          "spot_value_eur": "727.74896912047454",
+          "long_value_eur": "0.01",
+          "short_value_eur": "0.21",
+          "covered_value_eur": "727.96896912047454",
+          "nominal_gross_reference_eur": "727.97896912047454",
+          "nominal_net_reference_eur": "727.55896912047454",
+          "effective_net_exposure_eur": null,
+          "netting_implies_hedge": false
+        },
+        "SOL": {
+          "spot_value_eur": "140.61",
+          "long_value_eur": "0.02",
+          "short_value_eur": "0.10",
+          "covered_value_eur": "140.73",
+          "nominal_gross_reference_eur": "140.75",
+          "nominal_net_reference_eur": "140.55",
+          "effective_net_exposure_eur": null,
+          "netting_implies_hedge": false
+        }
+      },
+      "covered_value_eur": "1298.90896912047454",
+      "known_value_subtotal_eur": "1298.90896912047454",
+      "covered_scope_complete": true,
+      "missing_native_products": [],
+      "missing_scoped_valuations": 0,
+      "other_coin_position_rows_outside_scope": 24,
+      "bitpanda_shadow_rows_excluded": 0,
+      "unknowns": [],
+      "observed_risk": {
+        "status": "AVAILABLE",
+        "basis": "common_observed_EUR_simple_returns_at_current_values",
+        "bar_minutes": 15,
+        "closed_through": "2026-12-25T09:15:00+00:00",
+        "symbols": [
+          "BTC",
+          "BTC1S",
+          "BTC2L",
+          "ETH",
+          "ETH1S",
+          "ETH2L",
+          "SOL",
+          "SOL1S",
+          "SOL2L"
+        ],
+        "windows": {
+          "1": {
+            "status": "DESCRIPTIVE_ONLY_TOO_FEW_RETURNS",
+            "samples": 4,
+            "expected_returns": 4,
+            "observed_fraction": 1.0,
+            "portfolio_std_15m_eur": null,
+            "portfolio_std_15m_pct": null,
+            "component_correlation_matrix": null,
+            "worst_observed_15m_scenario": null
+          },
+          "18": {
+            "status": "AVAILABLE",
+            "samples": 69,
+            "expected_returns": 72,
+            "observed_fraction": 0.9583333333333334,
+            "portfolio_std_15m_eur": 3.682999633301391,
+            "portfolio_std_15m_pct": 0.2835456310533637,
+            "component_correlation_matrix": {
+              "BTC": {
+                "BTC": 1.0,
+                "BTC1S": -0.9865541888471129,
+                "BTC2L": 0.9914888963458472,
+                "ETH": 0.8497153205119886,
+                "ETH1S": -0.8632449513171021,
+                "ETH2L": 0.8749699289739552,
+                "SOL": 0.7898659052487242,
+                "SOL1S": -0.8133397392830296,
+                "SOL2L": 0.8082355348976705
+              },
+              "BTC1S": {
+                "BTC": -0.9865541888471129,
+                "BTC1S": 1.0,
+                "BTC2L": -0.9931819930135545,
+                "ETH": -0.828934874348104,
+                "ETH1S": 0.8486805545463862,
+                "ETH2L": -0.8598203839449208,
+                "SOL": -0.7968790515357751,
+                "SOL1S": 0.8141485746387301,
+                "SOL2L": -0.8057082767400681
+              },
+              "BTC2L": {
+                "BTC": 0.9914888963458472,
+                "BTC1S": -0.9931819930135545,
+                "BTC2L": 1.0,
+                "ETH": 0.8346315922600599,
+                "ETH1S": -0.8534757626417785,
+                "ETH2L": 0.8677989851720002,
+                "SOL": 0.7832034995941657,
+                "SOL1S": -0.8013258108551294,
+                "SOL2L": 0.7967531565923569
+              },
+              "ETH": {
+                "BTC": 0.8497153205119886,
+                "BTC1S": -0.828934874348104,
+                "BTC2L": 0.8346315922600599,
+                "ETH": 1.0,
+                "ETH1S": -0.9843811490945802,
+                "ETH2L": 0.9900281941005625,
+                "SOL": 0.8514022154017932,
+                "SOL1S": -0.8552519952709257,
+                "SOL2L": 0.8561834775731284
+              },
+              "ETH1S": {
+                "BTC": -0.8632449513171021,
+                "BTC1S": 0.8486805545463862,
+                "BTC2L": -0.8534757626417785,
+                "ETH": -0.9843811490945802,
+                "ETH1S": 1.0,
+                "ETH2L": -0.9884008282149701,
+                "SOL": -0.8459853061709106,
+                "SOL1S": 0.8531565141171918,
+                "SOL2L": -0.8458185317250133
+              },
+              "ETH2L": {
+                "BTC": 0.8749699289739552,
+                "BTC1S": -0.8598203839449208,
+                "BTC2L": 0.8677989851720002,
+                "ETH": 0.9900281941005625,
+                "ETH1S": -0.9884008282149701,
+                "ETH2L": 1.0,
+                "SOL": 0.8608288215684325,
+                "SOL1S": -0.8639765595163567,
+                "SOL2L": 0.8661346785947758
+              },
+              "SOL": {
+                "BTC": 0.7898659052487242,
+                "BTC1S": -0.7968790515357751,
+                "BTC2L": 0.7832034995941657,
+                "ETH": 0.8514022154017932,
+                "ETH1S": -0.8459853061709106,
+                "ETH2L": 0.8608288215684325,
+                "SOL": 1.0,
+                "SOL1S": -0.9838555218838234,
+                "SOL2L": 0.9824538554318945
+              },
+              "SOL1S": {
+                "BTC": -0.8133397392830296,
+                "BTC1S": 0.8141485746387301,
+                "BTC2L": -0.8013258108551294,
+                "ETH": -0.8552519952709257,
+                "ETH1S": 0.8531565141171918,
+                "ETH2L": -0.8639765595163567,
+                "SOL": -0.9838555218838234,
+                "SOL1S": 1.0,
+                "SOL2L": -0.9947335479551925
+              },
+              "SOL2L": {
+                "BTC": 0.8082355348976705,
+                "BTC1S": -0.8057082767400681,
+                "BTC2L": 0.7967531565923569,
+                "ETH": 0.8561834775731284,
+                "ETH1S": -0.8458185317250133,
+                "ETH2L": 0.8661346785947758,
+                "SOL": 0.9824538554318945,
+                "SOL1S": -0.9947335479551925,
+                "SOL2L": 1.0
+              }
+            },
+            "worst_observed_15m_scenario": {
+              "interval_end": "2026-12-24T18:30:00+00:00",
+              "change_at_current_values_eur": -12.143016017592855,
+              "change_at_current_values_pct": -0.934862742984615,
+              "product_return_pct": {
+                "BTC": -0.8705802632863691,
+                "BTC1S": 0.9903750829088676,
+                "BTC2L": -1.810652413397218,
+                "ETH": -0.9527461969029427,
+                "ETH1S": 0.9782463879504766,
+                "ETH2L": -1.7929145247088218,
+                "SOL": -0.7583240730025254,
+                "SOL1S": 0.6583091765519633,
+                "SOL2L": -1.2463536011067977
+              }
+            }
+          },
+          "72": {
+            "status": "AVAILABLE",
+            "samples": 283,
+            "expected_returns": 288,
+            "observed_fraction": 0.9826388888888888,
+            "portfolio_std_15m_eur": 4.653735251315127,
+            "portfolio_std_15m_pct": 0.358280323098107,
+            "component_correlation_matrix": {
+              "BTC": {
+                "BTC": 1.0,
+                "BTC1S": -0.991881928820873,
+                "BTC2L": 0.9905191287691478,
+                "ETH": 0.9025915895739719,
+                "ETH1S": -0.9052092520929186,
+                "ETH2L": 0.9077902280104762,
+                "SOL": 0.877060872262781,
+                "SOL1S": -0.8886166929443303,
+                "SOL2L": 0.8809455565555016
+              },
+              "BTC1S": {
+                "BTC": -0.991881928820873,
+                "BTC1S": 1.0,
+                "BTC2L": -0.995362074326742,
+                "ETH": -0.9017368983990985,
+                "ETH1S": 0.907126598504214,
+                "ETH2L": -0.9099167823598237,
+                "SOL": -0.8671225824860248,
+                "SOL1S": 0.8801862522464294,
+                "SOL2L": -0.8716006785168546
+              },
+              "BTC2L": {
+                "BTC": 0.9905191287691478,
+                "BTC1S": -0.995362074326742,
+                "BTC2L": 1.0,
+                "ETH": 0.9001298038244071,
+                "ETH1S": -0.902940705923649,
+                "ETH2L": 0.9115248450712994,
+                "SOL": 0.8612464650052196,
+                "SOL1S": -0.8727194221046551,
+                "SOL2L": 0.8688006635864279
+              },
+              "ETH": {
+                "BTC": 0.9025915895739719,
+                "BTC1S": -0.9017368983990985,
+                "BTC2L": 0.9001298038244071,
+                "ETH": 1.0,
+                "ETH1S": -0.9918225383429787,
+                "ETH2L": 0.9882776889012636,
+                "SOL": 0.8638476134164162,
+                "SOL1S": -0.8737172002065051,
+                "SOL2L": 0.8711379995025351
+              },
+              "ETH1S": {
+                "BTC": -0.9052092520929186,
+                "BTC1S": 0.907126598504214,
+                "BTC2L": -0.902940705923649,
+                "ETH": -0.9918225383429787,
+                "ETH1S": 1.0,
+                "ETH2L": -0.9900924589278365,
+                "SOL": -0.8638573369741123,
+                "SOL1S": 0.8741443839956634,
+                "SOL2L": -0.867810973871388
+              },
+              "ETH2L": {
+                "BTC": 0.9077902280104762,
+                "BTC1S": -0.9099167823598237,
+                "BTC2L": 0.9115248450712994,
+                "ETH": 0.9882776889012636,
+                "ETH1S": -0.9900924589278365,
+                "ETH2L": 1.0,
+                "SOL": 0.8660647591610133,
+                "SOL1S": -0.8757022631535469,
+                "SOL2L": 0.8750585111642522
+              },
+              "SOL": {
+                "BTC": 0.877060872262781,
+                "BTC1S": -0.8671225824860248,
+                "BTC2L": 0.8612464650052196,
+                "ETH": 0.8638476134164162,
+                "ETH1S": -0.8638573369741123,
+                "ETH2L": 0.8660647591610133,
+                "SOL": 1.0,
+                "SOL1S": -0.9894021208640741,
+                "SOL2L": 0.9886639342655698
+              },
+              "SOL1S": {
+                "BTC": -0.8886166929443303,
+                "BTC1S": 0.8801862522464294,
+                "BTC2L": -0.8727194221046551,
+                "ETH": -0.8737172002065051,
+                "ETH1S": 0.8741443839956634,
+                "ETH2L": -0.8757022631535469,
+                "SOL": -0.9894021208640741,
+                "SOL1S": 1.0,
+                "SOL2L": -0.9950262874851452
+              },
+              "SOL2L": {
+                "BTC": 0.8809455565555016,
+                "BTC1S": -0.8716006785168546,
+                "BTC2L": 0.8688006635864279,
+                "ETH": 0.8711379995025351,
+                "ETH1S": -0.867810973871388,
+                "ETH2L": 0.8750585111642522,
+                "SOL": 0.9886639342655698,
+                "SOL1S": -0.9950262874851452,
+                "SOL2L": 1.0
+              }
+            },
+            "worst_observed_15m_scenario": {
+              "interval_end": "2026-12-22T22:45:00+00:00",
+              "change_at_current_values_eur": -24.937442451004454,
+              "change_at_current_values_pct": -1.9198760685970355,
+              "product_return_pct": {
+                "BTC": -1.8843394730903351,
+                "BTC1S": 1.9446309675215323,
+                "BTC2L": -3.4979574634119937,
+                "ETH": -1.9061361145612632,
+                "ETH1S": 1.9294503240471217,
+                "ETH2L": -3.5022239921858045,
+                "SOL": -1.6193855391599454,
+                "SOL1S": 1.6695243236757307,
+                "SOL2L": -2.9858891355927564
+              }
+            }
+          }
+        },
+        "interpolated_observations": 0,
+        "synthetic_prices_used": false,
+        "forecast_calibrated": false,
+        "historical_portfolio_pnl_claimed": false,
+        "fees_deducted_again": false,
+        "limitations": [
+          "current_weights_historical_shocks_not_actual_account_PnL",
+          "DeFi_returns_use_spot_proxy_not_venue_execution_prices",
+          "no_exit_fee_or_spread_estimate",
+          "sampled_prices_miss_intrabar_losses",
+          "no_future_rebalancing_or_closeout_path_simulation",
+          "no_BTC_lead_signal_used",
+          "no_VaR_or_annualized_forecast"
+        ]
+      },
+      "orders_enabled": false,
+      "forecast_calibrated": false,
+      "automatic_reallocation_enabled": false,
+      "accounting_values_modified": false,
+      "nominal_exposure_is_effective_leverage": false,
+      "limitations": [
+        "only_BTC_ETH_SOL_market_risk",
+        "other_coins_not_in_risk_total",
+        "venue_bridge_credit_staking_risks_not_modeled",
+        "native_missing_asset_is_unknown_not_zero",
+        "native_Fusion_access_not_an_extra_holding",
+        "2x_reference_not_current_effective_leverage",
+        "long_and_short_not_a_risk_free_hedge"
+      ],
+      "evidence_sha256": "7c9368419fd50fb3759798b75934158f3bc0c32d1bd6686bf707a521aa10388a"
+    },
+    "portfolio_risk_scope": "BTC_ETH_SOL_SPOT_LONG_SHORT",
+    "rotation_reference": {
+      "schema_version": 1,
+      "version": "1.0.0-reference-only",
+      "status": "REFERENCE_ANALYSIS",
+      "source_at": "2026-12-25T09:25:13.448210+00:00",
+      "evaluated_at": "2026-12-25T09:30:47.531285+00:00",
+      "items": [
+        {
+          "underlying_symbol": "BTC",
+          "long_symbol": "BTC2L",
+          "short_symbol": "BTC1S",
+          "long_asset_id": "1ed5e973-6cac-646e-b114-3a29a52737c3",
+          "short_asset_id": "1ed5e973-70ff-6156-8348-3a29a52737c3",
+          "execution_access": "bitpanda_native",
+          "status": "DATA_REQUIRED",
+          "trends": {
+            "1": {
+              "confirmed": true,
+              "direction": "up",
+              "history_ready": true,
+              "daily_return_fraction": 0.19810897954405893,
+              "daily_return_pct": 19.810897954405892,
+              "r2": 0.8469640253635122,
+              "expected_return_pct": null
+            },
+            "18": {
+              "confirmed": false,
+              "direction": "unconfirmed",
+              "history_ready": false,
+              "daily_return_fraction": null,
+              "daily_return_pct": null,
+              "r2": null,
+              "expected_return_pct": null
+            },
+            "72": {
+              "confirmed": false,
+              "direction": "unconfirmed",
+              "history_ready": false,
+              "daily_return_fraction": null,
+              "daily_return_pct": null,
+              "r2": null,
+              "expected_return_pct": null
+            }
+          },
+          "confirmation_stage": 1,
+          "correlation_scale": 0.5973214661140646,
+          "reference_target_weights": null,
+          "reference_capital_eur": 100.0,
+          "reference_basis": "equal_hypothetical_sleeves_not_actual_portfolio",
+          "comparisons": [],
+          "scenario_review_candidate": false,
+          "blocking_reasons": [
+            "FEE_MODEL_REVIEW_EXPIRED"
+          ],
+          "valid_until": null,
+          "btc_lead_applied": false,
+          "actual_trade_amounts": null,
+          "expected_return_pct": null,
+          "execution_status": "NATIVE_QUOTE_AVAILABLE_BALANCE_AND_RISK_BUDGET_REQUIRED",
+          "portfolio_sizing_verified": false,
+          "recommendation_eligible": false,
+          "orders_enabled": false
+        },
+        {
+          "underlying_symbol": "ETH",
+          "long_symbol": "ETH2L",
+          "short_symbol": "ETH1S",
+          "long_asset_id": "1ed5e973-73cc-6578-847f-3a29a52737c3",
+          "short_asset_id": "1ed5e973-76ac-6180-b638-3a29a52737c3",
+          "execution_access": "bitpanda_native",
+          "status": "DATA_REQUIRED",
+          "trends": {
+            "1": {
+              "confirmed": true,
+              "direction": "up",
+              "history_ready": true,
+              "daily_return_fraction": 0.29384029877897944,
+              "daily_return_pct": 29.384029877897945,
+              "r2": 0.8721679462649787,
+              "expected_return_pct": null
+            },
+            "18": {
+              "confirmed": false,
+              "direction": "unconfirmed",
+              "history_ready": false,
+              "daily_return_fraction": null,
+              "daily_return_pct": null,
+              "r2": null,
+              "expected_return_pct": null
+            },
+            "72": {
+              "confirmed": false,
+              "direction": "unconfirmed",
+              "history_ready": false,
+              "daily_return_fraction": null,
+              "daily_return_pct": null,
+              "r2": null,
+              "expected_return_pct": null
+            }
+          },
+          "confirmation_stage": 1,
+          "correlation_scale": 0.5973214661140646,
+          "reference_target_weights": null,
+          "reference_capital_eur": 100.0,
+          "reference_basis": "equal_hypothetical_sleeves_not_actual_portfolio",
+          "comparisons": [],
+          "scenario_review_candidate": false,
+          "blocking_reasons": [
+            "FEE_MODEL_REVIEW_EXPIRED"
+          ],
+          "valid_until": null,
+          "btc_lead_applied": false,
+          "actual_trade_amounts": null,
+          "expected_return_pct": null,
+          "execution_status": "NATIVE_QUOTE_AVAILABLE_BALANCE_AND_RISK_BUDGET_REQUIRED",
+          "portfolio_sizing_verified": false,
+          "recommendation_eligible": false,
+          "orders_enabled": false
+        },
+        {
+          "underlying_symbol": "SOL",
+          "long_symbol": "SOL2L",
+          "short_symbol": "SOL1S",
+          "long_asset_id": "1edaeaf7-6e9b-6c5e-bb27-4a8b18153f58",
+          "short_asset_id": "1edaeaf7-6d01-6394-ac01-4a8b18153f58",
+          "execution_access": "bitpanda_native",
+          "status": "DATA_REQUIRED",
+          "trends": {
+            "1": {
+              "confirmed": true,
+              "direction": "up",
+              "history_ready": true,
+              "daily_return_fraction": 0.08217746886511956,
+              "daily_return_pct": 8.217746886511957,
+              "r2": 0.333008546650849,
+              "expected_return_pct": null
+            },
+            "18": {
+              "confirmed": false,
+              "direction": "unconfirmed",
+              "history_ready": false,
+              "daily_return_fraction": null,
+              "daily_return_pct": null,
+              "r2": null,
+              "expected_return_pct": null
+            },
+            "72": {
+              "confirmed": false,
+              "direction": "unconfirmed",
+              "history_ready": false,
+              "daily_return_fraction": null,
+              "daily_return_pct": null,
+              "r2": null,
+              "expected_return_pct": null
+            }
+          },
+          "confirmation_stage": 1,
+          "correlation_scale": 0.5973214661140646,
+          "reference_target_weights": null,
+          "reference_capital_eur": 100.0,
+          "reference_basis": "equal_hypothetical_sleeves_not_actual_portfolio",
+          "comparisons": [],
+          "scenario_review_candidate": false,
+          "blocking_reasons": [
+            "FEE_MODEL_REVIEW_EXPIRED"
+          ],
+          "valid_until": null,
+          "btc_lead_applied": false,
+          "actual_trade_amounts": null,
+          "expected_return_pct": null,
+          "execution_status": "NATIVE_QUOTE_AVAILABLE_BALANCE_AND_RISK_BUDGET_REQUIRED",
+          "portfolio_sizing_verified": false,
+          "recommendation_eligible": false,
+          "orders_enabled": false
+        }
+      ],
+      "scenario_review_candidate_count": 0,
+      "settings": {
+        "stage_risk_fractions": [
+          0.2,
+          0.5,
+          1.0
+        ],
+        "horizon_hours": 24.0,
+        "min_switch_advantage_pct": 1.0,
+        "min_switch_net_return_pct": 1.0,
+        "min_target_change_pct": 10.0,
+        "extra_cost_allowance_pct": 0.25
+      },
+      "correlations": {
+        "BTC/ETH": {
+          "18": {
+            "status": "AVAILABLE",
+            "samples": 69,
+            "correlation": 0.8495848280205393,
+            "descriptive_only": true,
+            "statistical_significance_claimed": false,
+            "expected_returns": 72,
+            "observed_fraction": 0.9583333333333334
+          },
+          "72": {
+            "status": "AVAILABLE",
+            "samples": 285,
+            "correlation": 0.9013730444763962,
+            "descriptive_only": true,
+            "statistical_significance_claimed": false,
+            "expected_returns": 288,
+            "observed_fraction": 0.9895833333333334
+          }
+        },
+        "BTC/SOL": {
+          "18": {
+            "status": "AVAILABLE",
+            "samples": 69,
+            "correlation": 0.7893907301361756,
+            "descriptive_only": true,
+            "statistical_significance_claimed": false,
+            "expected_returns": 72,
+            "observed_fraction": 0.9583333333333334
+          },
+          "72": {
+            "status": "AVAILABLE",
+            "samples": 283,
+            "correlation": 0.8769827699843258,
+            "descriptive_only": true,
+            "statistical_significance_claimed": false,
+            "expected_returns": 288,
+            "observed_fraction": 0.9826388888888888
+          }
+        },
+        "ETH/SOL": {
+          "18": {
+            "status": "AVAILABLE",
+            "samples": 69,
+            "correlation": 0.8513629781297319,
+            "descriptive_only": true,
+            "statistical_significance_claimed": false,
+            "expected_returns": 72,
+            "observed_fraction": 0.9583333333333334
+          },
+          "72": {
+            "status": "AVAILABLE",
+            "samples": 283,
+            "correlation": 0.86378347727063,
+            "descriptive_only": true,
+            "statistical_significance_claimed": false,
+            "expected_returns": 288,
+            "observed_fraction": 0.9826388888888888
+          }
+        }
+      },
+      "settings_basis": "unoptimized_review_assumptions_not_user_risk_budget",
+      "correlation_scaling_basis": "equal_sleeve_variance_reference_using_largest_absolute_pair_correlation",
+      "btc_lead_policy": "DISABLED_NO_REPEATABLE_EVIDENCE",
+      "btc_lead_review": {
+        "reviewed_at": "2026-11-23T21:55:24.267712+00:00",
+        "lags_minutes": [
+          15,
+          30,
+          45,
+          60
+        ],
+        "ETH": {
+          "complete_days": 27,
+          "validated_days": 0
+        },
+        "SOL": {
+          "complete_days": 26,
+          "validated_days": 0
+        }
+      },
+      "fee_model_reviewed_at": "2026-11-23",
+      "short_model_reviewed_at": "2026-11-10",
+      "synthetic_prices_used": false,
+      "accounting_values_modified": false,
+      "expected_return_pct": null,
+      "forecast_calibrated": false,
+      "orders_enabled": false,
+      "automatic_reallocation_enabled": false,
+      "trade_proposal_available": false,
+      "recommendation_eligible": false,
+      "limitations": [
+        "reference_cost_scenarios_not_calibrated_expected_returns",
+        "actual_execution_access_quotes_balances_and_tax_not_verified",
+        "actual_intraday_leverage_and_reset_paths_unknown",
+        "future_funding_only_no_historical_fee_double_deduction",
+        "not_a_full_portfolio_allocation_or_historical_profit_backtest"
+      ],
+      "evidence_sha256": "b2a27b7f983bdd85b20f988c04a38276cb54d7a983c8764edf6f48aa2ea38fb3"
+    },
+    "history_completeness": "ACCOUNT_INCEPTION_NOT_PROVEN"
+  }
+}
