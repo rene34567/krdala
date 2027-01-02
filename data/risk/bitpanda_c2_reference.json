@@ -1,0 +1,233 @@
+{
+  "schema_version": 2,
+  "snapshot_id": "20270102T164822Z",
+  "status": "ok",
+  "source_generated_at": "2027-01-02T16:48:22.717415+00:00",
+  "reference": {
+    "schema_version": 1,
+    "model_version": "1.0.0-c2-consumer",
+    "snapshot_id": "20270102T164822Z",
+    "source_generated_at": "2027-01-02T16:48:22.717415+00:00",
+    "evaluated_at": "2027-01-02T16:50:14.511745+00:00",
+    "review_sha256": "80213c3bc85b2fbd0ea47c9b3a48a3cc12ce52aeabd68e12fbfdb9f3705be300",
+    "actual_trade_amounts": null,
+    "trade_proposals": [],
+    "orders_enabled": false,
+    "executable": false,
+    "recommendation_eligible": false,
+    "trade_proposal_available": false,
+    "actual_stress_loss_verified": false,
+    "forecast_calibrated": false,
+    "actual_portfolio_risk_recomputed": false,
+    "status": "INPUTS_REQUIRED",
+    "signals": [
+      {
+        "underlying_symbol": "BTC",
+        "direction": "up",
+        "confirmation_stage": 1,
+        "meanreturn": {
+          "pair": "BTC/EUR",
+          "status": "UNAVAILABLE",
+          "direction": null,
+          "z_score": null,
+          "observed_at": null,
+          "lookback": "7D",
+          "strong_zone": 2.0,
+          "basis": "existing_EUR_pair_dashboard_zscore",
+          "formula_verified": false,
+          "resolution": "5m",
+          "interpolated": false,
+          "observed_fraction": 0.8998512642538423,
+          "observed_points": 1815,
+          "expected_points": 2017,
+          "max_gap_minutes": 95.0,
+          "last_label_at": "2027-01-02T16:45:00+00:00",
+          "reason": "FRESH_COMPLETE_MEANRETURN_HISTORY_REQUIRED",
+          "fallback_used": false,
+          "attempts": {
+            "5m": {
+              "status": "UNAVAILABLE",
+              "reason": "FRESH_COMPLETE_MEANRETURN_HISTORY_REQUIRED",
+              "observed_fraction": 0.8998512642538423,
+              "max_gap_minutes": 95.0
+            },
+            "15m": {
+              "status": "UNAVAILABLE",
+              "reason": "FRESH_COMPLETE_MEANRETURN_HISTORY_REQUIRED",
+              "observed_fraction": 0.9881129271916791,
+              "max_gap_minutes": 105.0
+            }
+          }
+        },
+        "b3_cost_review_candidate": false,
+        "b3_cost_status": "WATCH_COST_HURDLE",
+        "meanreturn_required": true,
+        "meanreturn_confirmed": false,
+        "stage_use_pct": "20",
+        "blocking_reasons": [
+          "CONFIRMING_EUR_MEANRETURN_REQUIRED"
+        ],
+        "alignment_bonus_pp": "0",
+        "effective_use_pct": "20",
+        "target_symbol": null
+      },
+      {
+        "underlying_symbol": "ETH",
+        "direction": "unconfirmed",
+        "confirmation_stage": 0,
+        "meanreturn": {
+          "pair": "ETH/EUR",
+          "status": "UNAVAILABLE",
+          "direction": null,
+          "z_score": null,
+          "observed_at": null,
+          "lookback": "7D",
+          "strong_zone": 2.0,
+          "basis": "existing_EUR_pair_dashboard_zscore",
+          "formula_verified": false,
+          "resolution": "5m",
+          "interpolated": false,
+          "observed_fraction": 0.8998512642538423,
+          "observed_points": 1815,
+          "expected_points": 2017,
+          "max_gap_minutes": 95.0,
+          "last_label_at": "2027-01-02T16:45:00+00:00",
+          "reason": "FRESH_COMPLETE_MEANRETURN_HISTORY_REQUIRED",
+          "fallback_used": false,
+          "attempts": {
+            "5m": {
+              "status": "UNAVAILABLE",
+              "reason": "FRESH_COMPLETE_MEANRETURN_HISTORY_REQUIRED",
+              "observed_fraction": 0.8998512642538423,
+              "max_gap_minutes": 95.0
+            },
+            "15m": {
+              "status": "UNAVAILABLE",
+              "reason": "FRESH_COMPLETE_MEANRETURN_HISTORY_REQUIRED",
+              "observed_fraction": 0.9881129271916791,
+              "max_gap_minutes": 105.0
+            }
+          }
+        },
+        "b3_cost_review_candidate": false,
+        "b3_cost_status": "DATA_REQUIRED",
+        "meanreturn_required": false,
+        "meanreturn_confirmed": false,
+        "stage_use_pct": "0",
+        "blocking_reasons": [
+          "CONFIRMED_1H_DIRECTION_REQUIRED",
+          "FRESH_B3_EVIDENCE_REQUIRED"
+        ],
+        "alignment_bonus_pp": "0",
+        "effective_use_pct": "0",
+        "target_symbol": null
+      },
+      {
+        "underlying_symbol": "SOL",
+        "direction": "unconfirmed",
+        "confirmation_stage": 0,
+        "meanreturn": {
+          "pair": "SOL/EUR",
+          "status": "UNAVAILABLE",
+          "direction": null,
+          "z_score": null,
+          "observed_at": null,
+          "lookback": "7D",
+          "strong_zone": 2.0,
+          "basis": "existing_EUR_pair_dashboard_zscore",
+          "formula_verified": false,
+          "resolution": "5m",
+          "interpolated": false,
+          "observed_fraction": 0.8998512642538423,
+          "observed_points": 1815,
+          "expected_points": 2017,
+          "max_gap_minutes": 95.0,
+          "last_label_at": "2027-01-02T16:45:00+00:00",
+          "reason": "FRESH_COMPLETE_MEANRETURN_HISTORY_REQUIRED",
+          "fallback_used": false,
+          "attempts": {
+            "5m": {
+              "status": "UNAVAILABLE",
+              "reason": "FRESH_COMPLETE_MEANRETURN_HISTORY_REQUIRED",
+              "observed_fraction": 0.8998512642538423,
+              "max_gap_minutes": 95.0
+            },
+            "15m": {
+              "status": "UNAVAILABLE",
+              "reason": "FRESH_COMPLETE_MEANRETURN_HISTORY_REQUIRED",
+              "observed_fraction": 0.9881129271916791,
+              "max_gap_minutes": 105.0
+            }
+          }
+        },
+        "b3_cost_review_candidate": false,
+        "b3_cost_status": "DATA_REQUIRED",
+        "meanreturn_required": false,
+        "meanreturn_confirmed": false,
+        "stage_use_pct": "0",
+        "blocking_reasons": [
+          "CONFIRMED_1H_DIRECTION_REQUIRED",
+          "FRESH_B3_EVIDENCE_REQUIRED"
+        ],
+        "alignment_bonus_pp": "0",
+        "effective_use_pct": "0",
+        "target_symbol": null
+      }
+    ],
+    "reference_allocation": null,
+    "execution_blockers": [
+      "NATIVE_EXECUTION_QUOTES_REQUIRED",
+      "ACTUAL_PRODUCT_LEVERAGE_AND_RESET_STRESS_REQUIRED",
+      "NET_SWITCH_COST_EVIDENCE_REQUIRED"
+    ],
+    "blocking_reasons": [
+      "MATCHING_PRODUCT_BALANCES_REQUIRED"
+    ],
+    "all_three_aligned": false,
+    "correlation_scale": "0.5965134674495941934832449100",
+    "correlation_policy": "B3_max_absolute_pair_correlation_scale",
+    "limitations": [
+      "linear_stress_screen_is_not_issuer_path_or_guaranteed_loss_bound",
+      "reference_fees_exclude_unobserved_execution_spread",
+      "possible_sales_are_conditional_not_spendable_cash",
+      "all_three_alignment_does_not_remove_correlation_risk"
+    ],
+    "valid_until": "2027-01-02T16:55:14.511745+00:00",
+    "history": {
+      "BTC": {
+        "mode": "EXISTING_PAIR_HISTORY",
+        "points_added": 165,
+        "missing_after": 37,
+        "quality_limits_unchanged": true,
+        "historical_availability_verified": false,
+        "accounting_eligible": false
+      },
+      "ETH": {
+        "mode": "EXISTING_PAIR_HISTORY",
+        "points_added": 163,
+        "missing_after": 39,
+        "quality_limits_unchanged": true,
+        "historical_availability_verified": false,
+        "accounting_eligible": false
+      },
+      "SOL": {
+        "mode": "EXISTING_PAIR_HISTORY",
+        "points_added": 163,
+        "missing_after": 39,
+        "quality_limits_unchanged": true,
+        "historical_availability_verified": false,
+        "accounting_eligible": false
+      }
+    },
+    "funding": {
+      "api_available_eur": "44.1",
+      "cash_plus_eur": "0",
+      "planning_available_eur": "44.1",
+      "cash_plus_status": "RECONFIRMATION_REQUIRED",
+      "cash_plus_api_verified": false,
+      "quote_required": true,
+      "total_counted_once": true
+    },
+    "projection_sha256": "f4cf3ef1a4b283033c19a175460c7783bf2b3f40516783b786115d8edab8ca94"
+  }
+}
